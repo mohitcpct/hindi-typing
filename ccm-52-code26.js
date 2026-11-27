@@ -1,5 +1,1048 @@
  const questionBank26 = {
 
+  "9th November 2026 - Shift1": [
+  {
+    "q": "Which component formed the core processing hardware of the second generation of computers, replacing the vacuum tubes used previously?",
+    "options": [
+      "1. Integrated Circuits",
+      "2. Transistors",
+      "3. Microprocessors",
+      "4. Artificial Intelligence"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "निम्नलिखित में से किस घटक ने द्वितीय पीढ़ी के कंप्यूटरों के मुख्य प्रोसेसिंग हार्डवेयर का निर्माण किया, जिसने पहले उपयोग की जाने वाली वैक्यूम ट्यूबों को प्रतिस्थापित किया?",
+    "options": [
+      "1. इंटीग्रेटेड सर्किट",
+      "2. ट्रांजिस्टर",
+      "3. माइक्रोप्रोसेसर",
+      "4. आर्टिफिशियल इंटेलिजेंस"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "During data processing, which specific CPU component is responsible for performing logical comparisons between two numeric values?",
+    "options": [
+      "1. Control Unit",
+      "2. Arithmetic Logic Unit",
+      "3. Memory Unit",
+      "4. Cache Memory"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "डेटा प्रोसेसिंग के दौरान, दो संख्यात्मक मानों (numeric values) नों के बीच तार्किक तुलना (logical comparison) करने के लिए कौन सा विशिष्ट CPU घटक जिम्मेदार है?",
+    "options": [
+      "1. कंट्रोल यूनिट",
+      "2. अरिथमेटिक लॉजिक यूनिट",
+      "3. मेमोरी यूनिट",
+      "4. कैश मेमोरी"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which of the following printer types physically strikes an ink ribbon against the paper to produce characters?",
+    "options": [
+      "1. Inkjet Printer",
+      "2. Laser Printer",
+      "3. Thermal Printer",
+      "4. Dot Matrix Printer"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा प्रिंटर प्रकार कागज पर अक्षर (characters) बनाने के लिए इंक रिबन (ink ribbon) पर भौतिक रूप से प्रहार (strike) करता है?",
+    "options": [
+      "1. इंकजेट प्रिंटर",
+      "2. लेजर प्रिंटर",
+      "3. थर्मल प्रिंटर",
+      "4. डॉट मैट्रिक्स प्रिंटर"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Which metric measures the number of distinct pixels in each dimension that can be displayed on a Visual Display Unit?",
+    "options": [
+      "1. Refresh Rate",
+      "2. Aspect Ratio",
+      "3. Display Resolution",
+      "4. Colour Depth"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा मेट्रिक (metric) किसी विज़ुअल डिस्प्ले यूनिट पर प्रदर्शित किए जा सकने वाले प्रत्येक आयाम में अलग-अलग पिक्सलों (distinct pixels) लों की संख्या को मापता है?",
+    "options": [
+      "1. रिफ्रेश रेट",
+      "2. आस्पेक्ट रेशियो",
+      "3. डिस्प्ले रेजोल्यूशन",
+      "4. कलर डेप्थ"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which category of software acts as an interface between the hardware and the user, providing core services and resource management for applications to run effectively?",
+    "options": [
+      "1. Application Software",
+      "2. System Software",
+      "3. Utility Software",
+      "4. Firmware Software"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "सॉफ़्टवेयर की कौन सी श्रेणी हार्डवेयर और उपयोगकर्ता के बीच एक इंटरफ़ेस के रूप में कार्य करती है, जो एप्लिकेशन को प्रभावी ढंग से चलाने के लिए मुख्य सेवाएं और संसाधन प्रबंधन (resource management) प्रदान करती है?",
+    "options": [
+      "1. एप्लिकेशन सॉफ्टवेयर",
+      "2. सिस्टम सॉफ्टवेयर",
+      "3. यूटिलिटी सॉफ्टवेयर",
+      "4. फर्मवेयर सॉफ्टवेयर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In a Windows operating system, which specialised keyboard key acts as a modifier and is commonly pressed alongside another key to perform a shortcut operation?",
+    "options": [
+      "1. Caps Lock Key",
+      "2. Enter Key",
+      "3. Control Key",
+      "4. Backspace Key"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "विंडोज ऑपरेटिंग सिस्टम में, कौन-सी विशिष्ट कीबोर्ड कुंजी (keyboard key) एक मॉडिफायर के रूप में कार्य करती है और सामान्यतः किसी शॉर्टकट कार्य को निष्पादित करने के लिए किसी अन्य कुंजी के साथ दबाई जाती है?",
+    "options": [
+      "1. Caps Lock कुंजी",
+      "2. Enter कुंजी",
+      "3. Control कुंजी",
+      "4. Backspace कुंजी"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "What is the smallest unit of digital data that can be processed and stored by a computer, representing a single binary value?",
+    "options": [
+      "1. Byte",
+      "2. Nibble",
+      "3. Bit",
+      "4. Word"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "डिजिटल डेटा की वह सबसे छोटी यूनिट क्या है जिसे कंप्यूटर द्वारा प्रोसेस और स्टोर किया जा सकता है, जो एक एकल बाइनरी मान को निरूपित करती है?",
+    "options": [
+      "1. बाइट",
+      "2. निबल",
+      "3. बिट",
+      "4. वर्ड"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which CPU component is primarily responsible for fetching and decoding instructions from memory, and directing their execution, rather than performing actual arithmetic or logical operations?",
+    "options": [
+      "1. Arithmetic Logic Unit",
+      "2. Control Unit",
+      "3. System Clock",
+      "4. Primary Memory"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन सा CPU घटक वास्तविक अंकगणितीय या तार्किक संचालन (arithmetic or logical operations) करने के बजाय, मुख्य रूप से मेमोरी से निर्देशों को प्राप्त करने (fetching), उन्हें डिकोड करने और उनके निष्पादन (execution) को निर्देशित करने के लिए जिम्मेदार है?",
+    "options": [
+      "1. अरिथमेटिक लॉजिक यूनिट",
+      "2. कंट्रोल यूनिट",
+      "3. सिस्टम क्लॉक",
+      "4. प्राइमरी मेमोरी"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A user installs a dedicated graphic design program to edit photographs. This program relies on the OS to function. What software category does it belong to?",
+    "options": [
+      "1. Application Software",
+      "2. System Software",
+      "3. Diagnostic Software",
+      "4. Firmware Software"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक उपयोगकर्ता फोटोग्राफ को एडिट करने के लिए एक समर्पित ग्राफिक डिज़ाइन प्रोग्राम इंस्टॉल करता है। यह प्रोग्राम कार्य करने के लिए OS पर निर्भर करता है। यह किस सॉफ्टवेयर श्रेणी के अंतर्गत आता है?",
+    "options": [
+      "1. एप्लिकेशन सॉफ्टवेयर",
+      "2. सिस्टम सॉफ्टवेयर",
+      "3. डायग्नोस्टिक सॉफ्टवेयर",
+      "4. फर्मवेयर सॉफ्टवेयर"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which open-source kernel, originally developed by Linus Torvalds, serves as the core foundation for operating system distributions like Ubuntu and Fedora?",
+    "options": [
+      "1. Windows",
+      "2. macOS",
+      "3. Linux",
+      "4. Unix"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "मूल रूप से लिनस टोरवाल्ड्स (Linus Torvalds) द्वारा विकसित कौन सा ओपन-सोर्स कर्नेल (kernel), उबंटू (Ubuntu) और फेडोरा (Fedora) जैसे ऑपरेटिंग सिस्टम वितरणों (distributions) के लिए मुख्य आधार के रूप में कार्य करता है?",
+    "options": [
+      "1. Windows",
+      "2. macOS",
+      "3. Linux",
+      "4. Unix"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which printed circuit board contains the principal components of a computer and provides the primary electronic connections for other peripherals to communicate?",
+    "options": [
+      "1. Graphics Card",
+      "2. Motherboard",
+      "3. Network Interface Card",
+      "4. Power Supply Unit"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा प्रिंटेड सर्किट बोर्ड, कंप्यूटर के मुख्य घटकों को समाहित करता है और अन्य पेरिफेरल (Peripherals) को संचार करने के लिए प्राथमिक इलेक्ट्रॉनिक कनेक्शन प्रदान करता है?",
+    "options": [
+      "1. ग्राफिक्स कार्ड",
+      "2. मदरबोर्ड",
+      "3. नेटवर्क इंटरफेस कार्ड",
+      "4. पावर सप्लाई यूनिट"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which discrete hardware component typically features its own dedicated Video RAM (VRAM) and processing unit to accelerate the rendering of images and frames for output?",
+    "options": [
+      "1. Sound Card",
+      "2. Graphics Card",
+      "3. Motherboard",
+      "4. Network Card"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "आउटपुट के लिए छवियों और फ़्रेमों की रेंडरिंग को गति देने के लिए, किस डिस्क्रीट (discrete) हार्डवेयर घटक में आमतौर पर अपना स्वयं का समर्पित वीडियो रैम (VRAM) और प्रोसेसिंग यूनिट होता है?",
+    "options": [
+      "1. साउंड कार्ड",
+      "2. ग्राफिक्स कार्ड",
+      "3. मदरबोर्ड",
+      "4. नेटवर्क कार्ड"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which specific input peripheral captures a user's physiological characteristics, such as a fingerprint minutiae pattern, and converts them into digital data for system access verification?",
+    "options": [
+      "1. Barcode Reader",
+      "2. Biometric Sensor",
+      "3. Optical Character Reader",
+      "4. Graphics Tablet"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन-सा विशिष्ट इनपुट पेरिफेरल उपयोगकर्ता की शारीरिक विशेषताओं, जैसे फिंगरप्रिंट के सूक्ष्म पैटर्न, को प्राप्त करके सिस्टम एक्सेस सत्यापन हेतु डिजिटल डेटा में बदलता है?",
+    "options": [
+      "1. बारकोड रीडर",
+      "2. बायोमेट्रिक सेंसर",
+      "3. ऑप्टिकल कैरेक्टर रीडर",
+      "4. ग्राफिक्स टैबलेट"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Under which software distribution model is the source code made available to the public under a license that specifically grants users the right to inspect, modify, and redistribute it subject to its terms?",
+    "options": [
+      "1. Proprietary Software",
+      "2. Open-source Software",
+      "3. Shareware Software",
+      "4. Commercial Software"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "किस सॉफ़्टवेयर वितरण मॉडल के तहत स्रोत कोड (source code) को एक लाइसेंस के अधीन जनता के लिए उपलब्ध कराया जाता है, जो विशेष रूप से उपयोगकर्ताओं को इसकी शर्तों के अधीन इसका निरीक्षण (inspect), संशोधन (modify) और पुनर्वितरण (redistribute) करने का अधिकार देता है?",
+    "options": [
+      "1. प्रोप्राइटरी सॉफ्टवेयर",
+      "2. ओपन-सोर्स सॉफ्टवेयर",
+      "3. शेयरवेयर सॉफ्टवेयर",
+      "4. कमर्शियल सॉफ्टवेयर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which type of translation program processes the high-level source code into machine code or object code prior to program execution, rather than translating it line-by-line during runtime?",
+    "options": [
+      "1. Interpreter",
+      "2. Compiler",
+      "3. Assembler",
+      "4. Debugger"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "किस प्रकार का ट्रांसलेशन प्रोग्राम रनटाइम के दौरान लाइन-दर-लाइन अनुवाद करने के बजाय, प्रोग्राम निष्पादन (execution) से पहले हाई-लेवल सोर्स कोड को मशीन कोड या ऑब्जेक्ट कोड में प्रोसेस करता है?",
+    "options": [
+      "1. इंटरप्रेटर",
+      "2. कंपाइलर",
+      "3. असेंबलर",
+      "4. डीबगर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which hardware port is specifically designed for high-definition video and audio transmission to a modern monitor?",
+    "options": [
+      "1. PS/2",
+      "2. VGA",
+      "3. HDMI",
+      "4. Serial"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा हार्डवेयर पोर्ट विशेष रूप से आधुनिक मॉनिटर में हाई-डेफिनिशन वीडियो और ऑडियो ट्रांसमिशन के लिए डिज़ाइन किया गया है?",
+    "options": [
+      "1. PS/2",
+      "2. VGA",
+      "3. HDMI",
+      "4. सीरियल"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In an Active Directory domain, what is authenticated when a user logs on to a network computer?",
+    "options": [
+      "1. The MAC address of the monitor",
+      "2. The user's domain credentials",
+      "3. The printer's IP address",
+      "4. The local router password"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक एक्टिव डायरेक्टरी (Active Directory) डोमेन में, जब कोई उपयोगकर्ता किसी नेटवर्क कंप्यूटर पर लॉग ऑन (log on) करता है, तो निम्नलिखित में से किसका प्रमाणीकरण (authentication) होता है?",
+    "options": [
+      "1. मॉनिटर का MAC एड्रेस",
+      "2. उपयोगकर्ता के डोमेन क्रेडेंशियल",
+      "3. प्रिंटर का IP एड्रेस",
+      "4. लोकल राउटर का पासवर्ड"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Windows, which file extension specifically denotes a Microsoft Windows Installer package?",
+    "options": [
+      "1. .exe",
+      "2. .msi",
+      "3. .bat",
+      "4. .dll"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows में, कौन सा फ़ाइल एक्सटेंशन विशेष रूप से Microsoft Windows इंस्टॉलर पैकेज (Windows Installer package) को दर्शाता है?",
+    "options": [
+      "1. .exe",
+      "2. .msi",
+      "3. .bat",
+      "4. .dll"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which Settings menu path allows a Windows 10 user to change their desktop wallpaper?",
+    "options": [
+      "1. System > Display",
+      "2. Personalization > Background",
+      "3. Network > Wi-Fi",
+      "4. Update > Security"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "विंडोज 10 उपयोगकर्ता को कौन-सा Settings मेनू पाथ डेस्कटॉप वॉलपेपर बदलने की सुविधा देता है?",
+    "options": [
+      "1. System > Display",
+      "2. Personalization > Background",
+      "3. Network > Wi-Fi",
+      "4. Update > Security"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What software translates document data into a format that a connected printer can understand?",
+    "options": [
+      "1. A web browser",
+      "2. An antivirus",
+      "3. A print driver",
+      "4. A word processor"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "कौन-सा सॉफ्टवेयर, डॉक्यूमेंट डेटा को ऐसे फॉर्मेट में ट्रां सलेट करता है जिसे कनेक्टेड प्रिंटर समझ सके?",
+    "options": [
+      "1. वेब ब्राउजर",
+      "2. एंटीवायरस",
+      "3. प्रिंट ड्राइवर",
+      "4. वर्ड प्रोसेसर"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which device is specifically designed to protect computer components from sudden high-voltage spikes?",
+    "options": [
+      "1. A surge protector",
+      "2. A wireless router",
+      "3. A USB hub",
+      "4. A KVM switch"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "कौन-सा डिवाइस कंप्यूटर के घटकों को अचानक आने वाले उच्च वोल्टेज स्पाइक से बचाने के लिए विशेष रूप से बनाया गया है?",
+    "options": [
+      "1. सर्ज प्रोटेक्टर",
+      "2. वायरलेस राउटर",
+      "3. USB हब",
+      "4. KVM स्विच"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Where can you add a new keyboard language layout in Windows 10?",
+    "options": [
+      "1. Time & Language settings",
+      "2. Network settings",
+      "3. Device Manager",
+      "4. Power options"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "विंडोज 10 (Windows 10) में आप एक नया कीबोर्ड लैंग्वेज लेआउट (keyboard language layout) कहाँ जोड़ सकते हैं?",
+    "options": [
+      "1. Time & Language settings",
+      "2. Network settings",
+      "3. Device Manager",
+      "4. Power options"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which built-in feature in Windows 10 Pro encrypts the entire system drive to prevent unauthorized offline data access?",
+    "options": [
+      "1. BitLocker",
+      "2. Windows Defender",
+      "3. Storage Spaces",
+      "4. File History"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "विंडोज 10 प्रो (Windows 10 Pro) का कौन-सा बिल्ट-इन फीचर अनधिकृत ऑफलाइन डेटा एक्सेस को रोकने के लिए संपूर्ण सिस्टम ड्राइव को एन्क्रिप्ट करता है?",
+    "options": [
+      "1. BitLocker",
+      "2. Windows Defender",
+      "3. Storage Spaces",
+      "4. File History"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which of the following password characteristics generally increases the computational search space required for a brute-force attack?",
+    "options": [
+      "1. Using a single, complex dictionary word",
+      "2. Repeating a predictable alphanumeric sequence",
+      "3. Increasing overall length and character variety",
+      "4. Using exclusively uppercase letters"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन सी पासवर्ड विशेषता आम तौर पर ब्रूट-फोर्स हमले (brute-force attack) के लिए आवश्यक कम्प्यूटेशनल खोज स्थान (search space) को बढ़ाती है?",
+    "options": [
+      "1. एक अकेले, जटिल डिक्शनरी शब्द का उपयोग करना",
+      "2. एक अनुमानित अल्फ़ान्यूमेरिक अनुक्रम को दोहराना",
+      "3. कुल लंबाई और वर्णों की विविधता (character variety) बढ़ाना",
+      "4. विशेष रूप से केवल अपरकेस (uppercase) अक्षरों का उपयोग करना"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In modern Windows environments, such as Windows 10 and 11, which command-line utility must an administrator run to scan and verify the integrity of all protected system files?",
+    "options": [
+      "1. ping",
+      "2. sfc /scannow",
+      "3. ipconfig",
+      "4. chkdsk"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 और 11 जैसे आधुनिक Windows वातावरण में, सभी सुरक्षित सिस्टम फ़ाइलों की अखंडता (integrity) को स्कैन और सत्यापित करने के लिए एक प्रशासक (administrator) को कौन सी कमांड-लाइन उपयोगिता चलानी चाहिए?",
+    "options": [
+      "1. ping",
+      "2. sfc /scannow",
+      "3. ipconfig",
+      "4. chkdsk"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When dragging a file from a local C: drive to a USB flash drive (D:), what is the default Windows action?",
+    "options": [
+      "1. It moves the file",
+      "2. It creates a shortcut",
+      "3. It copies the file",
+      "4. It deletes the file"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "जब किसी फ़ाइल को लोकल C: ड्राइव से USB फ्लैश ड्राइव (D:) में ड्रैग किया जाता है, तो डिफ़ॉल्ट विंडोज़ (Windows) क्रिया क्या होती है?",
+    "options": [
+      "1. यह फाइल को मूव करता है",
+      "2. यह शॉर्टकट बनाता है",
+      "3. यह फाइल को कॉपी करता है",
+      "4. यह फाइल को डिलीट करता है"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Windows 10 and 11, which built-in application is explicitly designed to provide automated troubleshooting steps and support for operating system issues?",
+    "options": [
+      "1. Device Manager",
+      "2. Get Help",
+      "3. Command Prompt",
+      "4. Task Manager"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 और 11 में, कौन सा अंतर्निहित (built-in) एप्लिकेशन स्पष्ट रूप से ऑपरेटिंग सिस्टम की समस्याओं के लिए स्वचालित समस्या निवारण (troubleshooting) चरण और सहायता प्रदान करने के लिए डिज़ाइन किया गया है?",
+    "options": [
+      "1. Device Manager",
+      "2. Get Help",
+      "3. Command Prompt",
+      "4. Task Manager"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When downloading a file via a web browser, which protocol specifically encrypts the communication connection between the browser and the web server?",
+    "options": [
+      "1. FTP",
+      "2. HTTP",
+      "3. HTTPS",
+      "4. Telnet"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "वेब ब्राउज़र के माध्यम से फ़ाइल डाउनलोड करते समय, कौन सा प्रोटोकॉल विशेष रूप से ब्राउज़र और वेब सर्वर के बीच संचार कनेक्शन को एन्क्रिप्ट करता है?",
+    "options": [
+      "1. FTP",
+      "2. HTTP",
+      "3. HTTPS",
+      "4. Telnet"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "What is the function of the 'Print Spooler' service in the Windows operating system?",
+    "options": [
+      "1. It cleans the print heads",
+      "2. It queues and manages print jobs in memory",
+      "3. It designs page layouts",
+      "4. It scans documents"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "विंडोज़ ऑपरेटिंग सिस्टम में 'Print Spooler' सर्विस का क्या कार्य है?",
+    "options": [
+      "1. यह प्रिंट हेड को क्लीन करती है",
+      "2. यह मेमोरी में प्रिंट जॉब्स को क्यू (queue) में रखती है और उन्हें मैनेज करती है",
+      "3. यह पेज लेआउट डिजाइन करती है",
+      "4. यह डॉक्यूमेंट्स को स्कैन करती है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Why does compressing a video file encoded with a modern lossy codec (such as H.264) into a standard ZIP archive yield very little size reduction?",
+    "options": [
+      "1. ZIP algorithms cannot process multimedia file headers",
+      "2. The video data is already highly compressed by the codec",
+      "3. Modern video files are inherently encrypted by the operating system",
+      "4. Standard ZIP compression only targets plain text files"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "आधुनिक लॉसी कोडेक (जैसे H.264) के साथ एन्कोड की गई वीडियो फ़ाइल को मानक ZIP आर्काइव में संपीड़ित (compress) करने पर फ़ाइल के आकार में बहुत कम कमी क्यों आती है?",
+    "options": [
+      "1. ZIP एल्गोरिदम मल्टीमीडिया फ़ाइल हेडर को प्रोसेस नहीं कर सकते",
+      "2. वीडियो डेटा कोडेक द्वारा पहले से ही अत्यधिक संपीड़ित (compressed) होता है",
+      "3. आधुनिक वीडियो फ़ाइलें स्वाभाविक रूप से ऑपरेटिंग सिस्टम द्वारा एन्क्रिप्ट की जाती हैं",
+      "4. मानक ZIP संपीड़न केवल प्लेन टेक्स्ट फ़ाइलों को लक्षित करता है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In MS Word 2019, which feature should you use to send a personalised invitation letter to 500 different recipients without typing each name manually?",
+    "options": [
+      "1. Macros",
+      "2. Mail Merge",
+      "3. AutoCorrect",
+      "4. Find and Replace"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एमएस वर्ड 2019 में, प्रत्येक नाम को मैन्युअल रूप से टाइप किए बिना 500 अलग-अलग प्राप्तकर्ताओं को एक व्यक्तिगत निमंत्रण पत्र भेजने के लिए आपको किस फीचर का उपयोग करना चाहिए?",
+    "options": [
+      "1. Macros",
+      "2. Mail Merge",
+      "3. AutoCorrect",
+      "4. Find and Replace"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In PowerPoint 2019, when interpreting a pie chart showing quarterly expenses, what does the size of each slice directly correspond to?",
+    "options": [
+      "1. Total number of expenses",
+      "2. Percentage of the total",
+      "3. Time taken for expenses",
+      "4. Average cost per month"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "पॉवरपॉइंट 2019 (PowerPoint 2019) में, त्रैमासिक व्यय को दर्शाने वाले एक पाई चार्ट की व्याख्या करते समय, प्रत्येक स्लाइस का साइज़ प्रत्यक्ष रूप से किसके संगत होता है?",
+    "options": [
+      "1. व्ययों की कुल संख्या",
+      "2. कुल योग का प्रतिशत",
+      "3. व्ययों के लिए लिया गया समय",
+      "4. प्रति माह औसत लागत"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which of the following is a function primarily performed by a web browser like Google Chrome?",
+    "options": [
+      "1. Routing internet traffic",
+      "2. Rendering HTML content",
+      "3. Hosting web databases",
+      "4. Assigning IP addresses"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा एक कार्य प्राथमिक रूप से गूगल क्रोम (Google Chrome) जैसे वेब ब्राउज़र द्वारा निष्पादित किया जाता है?",
+    "options": [
+      "1. इंटरनेट ट्रैफिक को रूट करना",
+      "2. HTML कंटेंट को रेंडर करना",
+      "3. वेब डेटाबेस को होस्ट करना",
+      "4. IP एड्रेस असाइन करना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "You need to apply the exact same formatting to ten different Excel 2019 workbooks daily. Assuming your recorded routine is saved in the central/global workbook file, which feature allows you to replay these steps with a single click?",
+    "options": [
+      "1. Format Painter",
+      "2. Macro",
+      "3. Conditional Formatting",
+      "4. Data Validation"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "आपको प्रतिदिन दस अलग-अलग Excel 2019 वर्कबुक में बिल्कुल एक जैसी फ़ॉर्मेटिंग लागू करनी होती है। यह मानते हुए कि आपकी रिकॉर्ड की गई रूटीन एक केंद्रीय/ग्लोबल वर्कबुक फ़ाइल में सहेजी गई है, कौन सी सुविधा आपको इन चरणों को एक ही क्लिक के साथ फिर से चलाने की अनुमति देती है?",
+    "options": [
+      "1. Format Painter",
+      "2. Macro",
+      "3. Conditional Formatting",
+      "4. Data Validation"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When using Google Search, which operator should you place between two keywords to ensure search results contain at least one of the two words, including results that may contain both?",
+    "options": [
+      "1. AND",
+      "2. NOT",
+      "3. OR",
+      "4. NEAR"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Google Search का उपयोग करते समय, खोज परिणामों में दोनों में से कम से कम एक शब्द शामिल करने के लिए (जिसमें वे परिणाम भी शामिल हैं जिनमें दोनों शब्द हो सकते हैं), आपको दो कीवर्ड के बीच कौन सा ऑपरेटर रखना चाहिए?",
+    "options": [
+      "1. AND",
+      "2. NOT",
+      "3. OR",
+      "4. NEAR"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Microsoft Word 2019, what does a red wavy underline beneath a word indicate by default?",
+    "options": [
+      "1. Grammatical error",
+      "2. Contextual spelling error",
+      "3. Spelling error",
+      "4. Formatting inconsistency"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "माइक्रोसॉफ्ट वर्ड 2019 (Microsoft Word 2019) में, डिफ़ॉल्ट रूप से किसी शब्द के नीचे लाल लहरदार अंडरलाइन (red wavy underline) क्या दर्शाती है?",
+    "options": [
+      "1. व्याकरण संबंधी त्रुटि (Grammatical error)",
+      "2. संदर्भगत वर्तनी त्रुटि (Contextual spelling error)",
+      "3. वर्तनी त्रुटि (Spelling error)",
+      "4. फॉर्मेटिंग असंगति (Formatting inconsistency)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which of the following scenarios best demonstrates the process of uploading information to the internet?",
+    "options": [
+      "1. Saving a PDF attachment from an email to your local drive",
+      "2. Watching a live video broadcast on a streaming platform",
+      "3. Publishing a newly recorded video file onto a YouTube channel",
+      "4. Loading a webpage's text content into a browser tab"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा परिदृश्य इंटरनेट पर सूचना अपलोड करने की प्रक्रिया को सर्वोत्तम रूप से प्रदर्शित करता है?",
+    "options": [
+      "1. ईमेल से PDF अटैचमेंट को अपनी लोकल ड्राइव पर सेव करना",
+      "2. किसी स्ट्रीमिंग प्लेटफॉर्म पर लाइव वीडियो प्रसारण देखना",
+      "3. YouTube चैनल पर हाल ही में रिकॉर्ड की गई वीडियो फ़ाइल पब्लिश करना",
+      "4. वेबपेज के टेक्स्ट कंटेंट को ब्राउजर टैब में लोड करना"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In MS Word 2019, if you insert a page number strictly at the bottom margin of the document, which section of the page layout are you modifying?",
+    "options": [
+      "1. Header",
+      "2. Footer",
+      "3. Endnote",
+      "4. Margin Note"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एमएस वर्ड 2019 में, यदि आप डॉक्यूमेंट के ठीक बॉटम मार्जिन पर पेज नंबर इन्सर्ट करते हैं, तो आप पेज लेआउट के किस सेक्शन को मॉडिफाई कर रहे हैं?",
+    "options": [
+      "1. Header",
+      "2. Footer",
+      "3. Endnote",
+      "4. Margin Note"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "You receive a link to a cloud storage folder containing project files. If you are accessing this storage environment strictly through a web browser, which action must you perform first to edit these files offline on your local computer?",
+    "options": [
+      "1. Upload the files",
+      "2. Sync the browser",
+      "3. Download the files",
+      "4. Index the folder"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "आपको प्रोजेक्ट फ़ाइलों वाले क्लाउड स्टोरेज फ़ोल्डर का लिंक प्राप्त होता है। यदि आप इस स्टोरेज वातावरण तक केवल वेब ब्राउज़र के माध्यम से पहुँच रहे हैं, तो अपने स्थानीय कंप्यूटर पर इन फ़ाइलों को ऑफ़लाइन संपादित करने के लिए आपको सबसे पहले क्या करना होगा?",
+    "options": [
+      "1. फाइलें अपलोड करना",
+      "2. ब्राउजर सिंक करना",
+      "3. फाइलें डाउनलोड करना",
+      "4. फोल्डर को इंडेक्स करना"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "When you launch Microsoft Word 2019 to start a brand-new project, which option from the start screen allows you to begin with a completely empty workspace?",
+    "options": [
+      "1. Blank document",
+      "2. New template",
+      "3. Recent document",
+      "4. Web layout"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "नया प्रोजेक्ट शुरू करने के लिए Microsoft Word 2019 खोलते समय स्टार्ट स्क्रीन का कौन-सा विकल्प पूरी तरह खाली वर्कस्पेस से शुरुआत करने देता है?",
+    "options": [
+      "1. Blank document",
+      "2. New template",
+      "3. Recent document",
+      "4. Web layout"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Excel 2019, which chart type is most appropriate to explicitly display the hierarchical structure and proportions of data using nested rectangles?",
+    "options": [
+      "1. Treemap chart",
+      "2. Sunburst chart",
+      "3. Waterfall chart",
+      "4. Area chart"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Excel 2019 में, नेस्टेड आयतों (nested rectangles) तों का उपयोग करके डेटा की पदानुक्रमित संरचना (hierarchical structure) और अनुपात को स्पष्ट रूप से प्रदर्शित करने के लिए कौन-सा चार्ट प्रकार सबसे उपयुक्त है?",
+    "options": [
+      "1. ट्रीमैप चार्ट (Treemap chart)",
+      "2. सनबर्स्ट चार्ट (Sunburst chart)",
+      "3. वॉटरफॉल चार्ट (Waterfall chart)",
+      "4. एरिया चार्ट (Area chart)"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If a cell in Excel 2019 containing a standard positive number in General format displays '######', what is the primary reason for this behavior?",
+    "options": [
+      "1. The formula contains a division by zero",
+      "2. The number has negative decimal places",
+      "3. The column width is too narrow for the number",
+      "4. The cell format is set to Text instead of Number"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "यदि Excel 2019 में सामान्य (General) फ़ॉर्मेट में एक मानक सकारात्मक संख्या (positive number) वाली कोई सेल '######' प्रदर्शित करती है, तो इस व्यवहार का प्राथमिक कारण क्या है?",
+    "options": [
+      "1. फ़ॉर्मूले में शून्य से विभाजन (division by zero) शामिल है",
+      "2. संख्या में ऋणात्मक दशमलव स्थान हैं",
+      "3. कॉलम की चौड़ाई संख्या के लिए बहुत संकीर्ण है",
+      "4. सेल फ़ॉर्मेट को 'नंबर (Number)' के स्थान पर 'टेक्स्ट (Text)' पर सेट किया गया है"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "According to the official documentation for the Zoom Desktop Client for Windows (version 5.x), which specific checkboxes in the Share Screen window are explicitly designed to optimize the frame rate of a shared video and broadcast the computer's audio to participants?",
+    "options": [
+      "1. Change the video rendering method from Hardware to Software in Video Settings.",
+      "2. \"Share sound\" and \"Optimize for video clip\"",
+      "3. Enable \"High Fidelity Audio Mode\" and increase the frame rate limit in Advanced Settings.",
+      "4. Switch the network protocol to \"TCP only\" to prevent packet loss during the share."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows के लिए Zoom डेस्कटॉप क्लाइंट (संस्करण 5.x) के आधिकारिक दस्तावेज़ों के अनुसार, शेयर स्क्रीन (Share Screen) विंडो में कौन से विशिष्ट चेकबॉक्स स्पष्ट रूप से साझा किए गए वीडियो के फ्रेम रेट को अनुकूलित (optimize) करने और कंप्यूटर के ऑडियो को प्रतिभागियों तक प्रसारित (broadcast) करने के लिए डिज़ाइन किए गए हैं?",
+    "options": [
+      "1. वीडियो सेटिंग्स में वीडियो रेंडरिंग विधि को हार्डवेयर से सॉफ़्टवेयर में बदलें।",
+      "2. \"Share sound\" और \"Optimize for video clip\"",
+      "3. उन्नत सेटिंग्स (Advanced Settings) में \"High Fidelity Audio Mode\" सक्षम करें और फ्रेम दर सीमा बढ़ाएं।",
+      "4. शेयर के दौरान पैकेट लॉस को रोकने के लिए नेटवर्क प्रोटोकॉल को \"TCP only\" पर स्विच करें।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In MS Word 2019, which command specifically transforms an existing list of comma-separated text into a structured table?",
+    "options": [
+      "1. Draw Table",
+      "2. Insert Table",
+      "3. Convert Text to Table",
+      "4. Quick Tables"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "एमएस वर्ड 2019 में, कौन-सा कमांड विशेष रूप से कॉमा द्वारा पृथक्कृत टेक्स्ट की मौजूदा लिस्ट को एक स्ट्रक्चर्ड टेबल में परिवर्तित करता है?",
+    "options": [
+      "1. Draw Table",
+      "2. Insert Table",
+      "3. Convert Text to Table",
+      "4. Quick Tables"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "You have a large dataset in Excel 2019 and want to automatically add sorting and filtering dropdowns to the column headers. What should you do?",
+    "options": [
+      "1. Format as Table",
+      "2. Merge and Center",
+      "3. Wrap Text",
+      "4. Group Columns"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "आपके पास एक्सेल 2019 (Excel 2019) में एक बड़ा डेटासेट है और आप कॉलम हेडर में स्वचालित रूप से सॉर्टिंग (sorting) एवं फ़िल्टरिंग (filtering) ड्रॉपडाउन जोड़ना चाहते हैं। आपको क्या करना चाहिए?",
+    "options": [
+      "1. Format as Table",
+      "2. Merge and Center",
+      "3. Wrap Text",
+      "4. Group Columns"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "When composing an email, what is the primary purpose of placing an email address in the BCC field instead of the CC field?",
+    "options": [
+      "1. To highlight the primary recipient",
+      "2. To hide the recipient's address from others",
+      "3. To bypass the recipient's spam filter",
+      "4. To request an automated read receipt"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "ई-मेल कंपोज़ करते समय, किसी ई-मेल एड्रेस को CC फ़ील्ड के स्थान पर BCC फ़ील्ड में रखने का प्राथमिक प्रयोजन क्या है?",
+    "options": [
+      "1. प्राथमिक प्राप्तकर्ता को हाइलाइट करना",
+      "2. प्राप्तकर्ता का एड्रेस अन्य लोगों से छिपाना",
+      "3. प्राप्तकर्ता के स्पैम फिल्टर को बायपास करना",
+      "4. ऑटोमेटेड रीड रिसीप्ट की रिक्वेस्ट करना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In a 50-page Word 2019 document, you want the first page's header to remain completely blank while pages 2 through 50 display the document title. Which option achieves this directly without section breaks?",
+    "options": [
+      "1. Different Odd & Even Pages",
+      "2. Show Document Text",
+      "3. Different First Page",
+      "4. Link to Previous"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "50-पेज वाले वर्ड 2019 (Word 2019) डॉक्यूमेंट में, आप चाहते हैं कि पहले पेज का हेडर पूरी तरह से रिक्त (blank) रहे, जबकि पेज 2 से 50 तक डॉक्यूमेंट का टाइटल प्रदर्शित हो। सेक्शन ब्रेक्स (section breaks) के बिना इसे सीधे प्राप्त करने के लिए कौन सा ऑप्शन उपयुक्त है?",
+    "options": [
+      "1. Different Odd & Even Pages",
+      "2. Show Document Text",
+      "3. Different First Page",
+      "4. Link to Previous"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Excel 2019, which of the following represents the correct syntax to calculate the mathematical average of cells A1 through A5?",
+    "options": [
+      "1. =@MEAN(A1:A5)",
+      "2. =AVERAGE(A1-A5)",
+      "3. =AVERAGE(A1:A5)",
+      "4. =SUM(A1:A5)/COUNT(A1,A5)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "एक्सेल 2019 में, निम्नलिखित में से कौन-सा विकल्प सेल A1 से A5 का गणितीय औसत (mathematical average) परिकलित करने के लिए सही सिंटैक्स (syntax) को निरूपित करता है?",
+    "options": [
+      "1. =@MEAN(A1:A5)",
+      "2. =AVERAGE(A1-A5)",
+      "3. =AVERAGE(A1:A5)",
+      "4. =SUM(A1:A5)/COUNT(A1,A5)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "On a standard Windows setup, which keyboard shortcut in Excel 2019 is used to start editing the contents of the active cell?",
+    "options": [
+      "1. F2",
+      "2. F4",
+      "3. F12",
+      "4. F9"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक मानक Windows सेटअप पर, Excel 2019 में सक्रिय सेल की सामग्री को संपादित करना शुरू करने के लिए किस कीबोर्ड शॉर्टकट का उपयोग किया जाता है?",
+    "options": [
+      "1. F2",
+      "2. F4",
+      "3. F12",
+      "4. F9"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "When copying the formula =A$1+B1 from cell C1 to C2 in Excel 2019, what will the resulting formula be in C2?",
+    "options": [
+      "1. =A$2+B2",
+      "2. =A$1+B2",
+      "3. =A$1+B1",
+      "4. =A$2+B1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "जब आप एक्सेल 2019 में फ़ॉर्मूला =A$1+B1 को सेल C1 से C2 में कॉपी करते हैं, तो C2 में परिणामी फ़ॉर्मूला क्या होगा?",
+    "options": [
+      "1. =A$2+B2",
+      "2. =A$1+B2",
+      "3. =A$1+B1",
+      "4. =A$2+B1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In MS Word 2019 for Windows, which keyboard shortcut removes manually applied paragraph formatting (such as indentation and line spacing) from the selected text and restores the formatting defined by its applied style?",
+    "options": [
+      "1. Ctrl + Spacebar",
+      "2. Ctrl+Shift+N",
+      "3. Ctrl+Shift+F",
+      "4. Ctrl + Q"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Windows के लिए MS Word 2019 में, कौन सा कीबोर्ड शॉर्टकट चयनित टेक्स्ट से मैन्युअल रूप से लागू की गई पैराग्राफ फ़ॉर्मेटिंग (जैसे इंडेंटेशन और लाइन स्पेसिंग) को हटा देता है और इसके लागू स्टाइल द्वारा परिभाषित फ़ॉर्मेटिंग को पुनर्स्थापित करता है?",
+    "options": [
+      "1. Ctrl + Spacebar",
+      "2. Ctrl+Shift+N",
+      "3. Ctrl+Shift+F",
+      "4. Ctrl + Q"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Which of the following alignment options evenly distributes text between the left and right margins, adding extra spaces between words if necessary?",
+    "options": [
+      "1. Align Left",
+      "2. Center",
+      "3. Justify",
+      "4. Align Right"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा अलाइनमेंट ऑप्शन टेक्स्ट को बाएँ और दाएँ मार्जिन के बीच समान रूप से वितरित करता है तथा आवश्यकतानुसार शब्दों के बीच अतिरिक्त स्पेस जोड़ता है?",
+    "options": [
+      "1. Align Left",
+      "2. Center",
+      "3. Justify",
+      "4. Align Right"
+    ],
+    "answer": 2
+  }
+],
+
 "5th Sep 2026 - Shift1": [
   {
     "q": "Which statement best describes the role of a compiler in computer languages?",
