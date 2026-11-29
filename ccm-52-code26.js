@@ -1,6 +1,1049 @@
  const questionBank26 = {
 
-  "9th November 2026 - Shift1": [
+  "14th November 2026 - Shift1": [
+  {
+    "q": "Which flat-panel display technology uses liquid crystals combined with polarizers to produce images, commonly found in modern computer monitors?",
+    "options": [
+      "1. Organic Light Emitting Diode",
+      "2. Cathode Ray Tube",
+      "3. Liquid Crystal Display",
+      "4. Plasma Display Panel"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सी फ्लैट-पैनल डिस्प्ले तकनीक, इमेजेस बनाने के लिए पोलराइजर के साथ लिक्विड क्रिस्टल का उपयोग करती है और सामान्यतः आधुनिक कंप्यूटर मॉनिटर में पाई जाती है?",
+    "options": [
+      "1. ऑर्गेनिक लाइट एमिटिंग डायोड",
+      "2. कैथोड रे ट्यूब",
+      "3. लिक्विड क्रिस्टल डिस्प्ले",
+      "4. प्लाज़्मा डिस्प्ले पैनल"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which input device consists of a stick that pivots on a base and reports its angle or direction to the device it is controlling?",
+    "options": [
+      "1. Trackball",
+      "2. Joystick",
+      "3. Touchpad",
+      "4. Light Pen"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "निम्नलिखित में से किस इनपुट डिवाइस में एक बेस पर घूमने वाली स्टिक होती है, जो उस डिवाइस को अपना कोण या दिशा बताती है जिसे वह नियंत्रित कर रही होती है?",
+    "options": [
+      "1. ट्रैकबॉल",
+      "2. जॉयस्टिक",
+      "3. टचपैड",
+      "4. लाइट पेन"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which optical storage medium introduced in the 1980s typically holds up to 700 MB of digital audio or data using microscopic pits read by a laser?",
+    "options": [
+      "1. Digital Versatile Disc",
+      "2. Compact Disc",
+      "3. Floppy Disk",
+      "4. Solid State Drive"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "1980 के दशक में प्रस्तुत किया गया कौन-सा ऑप्टिकल स्टोरेज माध्यम सामान्यतः 700 MB तक का डिजिटल ऑडियो या डेटा संग्रहीत करता है और जिसमें लेज़र द्वारा पढ़े जाने वाले सूक्ष्म गड्ढों का उपयोग होता है?",
+    "options": [
+      "1. डिजिटल वर्सेटाइल डिस्क",
+      "2. कॉम्पैक्ट डिस्क",
+      "3. फ्लॉपी डिस्क",
+      "4. सॉलिड स्टेट ड्राइव"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which hardware peripheral receives analog audio signals from a computer's sound card and converts them into audible sound waves?",
+    "options": [
+      "1. Microphone",
+      "2. Speaker",
+      "3. Synthesizer",
+      "4. Amplifier"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन-सा हार्डवेयर पेरिफेरल, कंप्यूटर के साउंड कार्ड से एनालॉग ऑडियो सिग्नल प्राप्त करता है और उन्हें श्रव्य ध्वनि तरंगों में बदल देता है?",
+    "options": [
+      "1. माइक्रोफोन",
+      "2. स्पीकर",
+      "3. सिंथेसाइजर",
+      "4. एम्प्लीफायर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In digital data processing, which fundamental storage unit consists of exactly eight bits and is commonly used to represent a single alphanumeric character?",
+    "options": [
+      "1. Nibble",
+      "2. Word",
+      "3. Byte",
+      "4. Block"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "डिजिटल डेटा प्रोसेसिंग में, कौन-सी मूल स्टोरेज यूनिट में ठीक आठ बिट होते हैं और जिसका उपयोग सामान्यतः एकल अल्फ़ान्यूमेरिक कैरेक्टर को निरूपित करने के लिए किया जाता है?",
+    "options": [
+      "1. निबल (Nibble)",
+      "2. वर्ड (Word)",
+      "3. बाइट (Byte)",
+      "4. ब्लॉक (Block)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A logistics office needs to convert signed paper delivery receipts into digital PDF images for their records. Which specific hardware device should they connect to their system?",
+    "options": [
+      "1. Scanner",
+      "2. Barcode Reader",
+      "3. Graphics Tablet",
+      "4. Light Pen"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक लॉजिस्टिक्स कार्यालय को हस्ताक्षरित कागजी डिलीवरी रिसीप्ट को अपने रिकॉर्ड के लिए डिजिटल PDF इमेज में बदलना है। उन्हें अपने सिस्टम से कौन-सा विशिष्ट हार्डवेयर डिवाइस कनेक्ट करना चाहिए?",
+    "options": [
+      "1. स्कैनर",
+      "2. बारकोड रीडर",
+      "3. ग्राफिक्स टैबलेट",
+      "4. लाइट पेन"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In the standard IEC binary data storage system, which measurement unit is strictly equivalent to exactly 1,024 Kibibytes (KiB)?",
+    "options": [
+      "1. Gibibyte (GiB)",
+      "2. Mebibyte (MiB)",
+      "3. Tebibyte (TiB)",
+      "4. Pebibyte (PiB)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "मानक IEC बाइनरी डेटा स्टोरेज सिस्टम में, कौन-सी मापन यूनिट ठीक 1,024 किबिबाइट (KiB) के बराबर होती है?",
+    "options": [
+      "1. गिबिबाइट (GiB)",
+      "2. मेबिबाइट (MiB)",
+      "3. टेबिबाइट (TiB)",
+      "4. पेबिबाइट (PiB)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which type of programming language provides strong abstraction from the computer's instruction set architecture, utilizing human-readable keywords rather than direct memory addresses?",
+    "options": [
+      "1. Assembly-level language",
+      "2. Machine-level language",
+      "3. High-level language",
+      "4. Binary language"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "किस प्रकार की प्रोग्रामिंग लैंग्वेज, कंप्यूटर के इंस्ट्रक्शन सेट आर्किटेक्चर से उच्च स्तर का एब्स्ट्रैक्शन प्रदान करती है और प्रत्यक्ष मेमोरी एड्रेस के बजाय मानव-पठनीय कीवर्ड का उपयोग करती है?",
+    "options": [
+      "1. असेंबली लेवल लैंग्वेज",
+      "2. मशीन लेवल लैंग्वेज",
+      "3. हाई लेवल लैंग्वेज",
+      "4. बाइनरी लैंग्वेज"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A bank processes thousands of paper cheques daily. Which specialized technology is used to accurately read the unique ink characters printed at the bottom of these cheques?",
+    "options": [
+      "1. Optical Mark Recognition",
+      "2. Optical Character Recognition",
+      "3. Barcode Reader",
+      "4. Magnetic Ink Character Recognition"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "एक बैंक प्रतिदिन हजारों कागजी चेक प्रोसेस करता है। इन चेकों के निचले भाग में विशिष्ट स्याही से मुद्रित अद्वितीय कैरेक्टर को सटीक रूप से पढ़ने के लिए किस विशेष तकनीक का उपयोग किया जाता है?",
+    "options": [
+      "1. ऑप्टिकल मार्क रिकग्निशन",
+      "2. ऑप्टिकल कैरेक्टर रिकग्निशन",
+      "3. बारकोड रीडर",
+      "4. मैग्नेटिक इंक कैरेक्टर रिकग्निशन"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "A retail store wants a point-of-sale terminal where cashiers can directly interact with the interface by tapping the display, eliminating the need for a mouse. Which technology enables this?",
+    "options": [
+      "1. Touch Screen",
+      "2. Graphics Tablet",
+      "3. Light Pen",
+      "4. Touchpad"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक रिटेल स्टोर ऐसा पॉइंट-ऑफ-सेल टर्मिनल चाहता है जिसमें कैशियर डिस्प्ले पर टैप करके सीधे इंटरफेस के साथ इंटरैक्ट कर सकें और माउस की आवश्यकता समाप्त हो जाए। कौन-सी तकनीक इसे संभव बनाती है?",
+    "options": [
+      "1. टच स्क्रीन",
+      "2. ग्राफिक्स टैबलेट",
+      "3. लाइट पेन",
+      "4. टचपैड"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "A company needs to distribute a promotional multimedia data file that is 3.5 GB in size on a physical, read-only optical disc. Based strictly on storage capacity, which of the listed standard mediums is the most suitable choice to hold this single file?",
+    "options": [
+      "1. Compact Disc",
+      "2. Floppy Disk",
+      "3. Digital Versatile Disc",
+      "4. Magnetic Tape"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "एक कंपनी को 3.5 GB साइज़ की प्रमोशनल मल्टीमीडिया डेटा फाइल किसी भौतिक, रीड-ओनली ऑप्टिकल डिस्क पर वितरित करनी है। केवल स्टोरेज क्षमता के आधार पर, इस एकल फाइल को रखने के लिए सूचीबद्ध मानक माध्यमों में से कौन-सा सबसे उपयुक्त विकल्प है?",
+    "options": [
+      "1. कॉम्पैक्ट डिस्क",
+      "2. फ्लॉपी डिस्क",
+      "3. डिजिटल वर्सेटाइल डिस्क",
+      "4. मैग्नेटिक टेप"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which programming language consists of binary instructions that can be executed directly by the central processing unit without translation?",
+    "options": [
+      "1. High Level Language",
+      "2. Assembly Level Language",
+      "3. Machine Level Language",
+      "4. Query Language"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "कौन-सी प्रोग्रामिंग लैंग्वेज बाइनरी इंस्ट्रक्शन से बनी होती है, जिन्हें बिना अनुवाद के सेंट्रल प्रोसेसिंग यूनिट द्वारा सीधे एग्जीक्यूट किया जा सकता है?",
+    "options": [
+      "1. हाई लेवल लैंग्वेज",
+      "2. असेंबली लेवल लैंग्वेज",
+      "3. मशीन लेवल लैंग्वेज",
+      "4. क्वेरी लैंग्वेज"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which low-level programming language uses short mnemonic codes like 'ADD' or 'MOV' to represent instructions and requires a specific utility to translate them into executable machine code?",
+    "options": [
+      "1. Assembly Level Language",
+      "2. Machine Level Language",
+      "3. High Level Language",
+      "4. Markup Language"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "कौन-सी लो-लेवल प्रोग्रामिंग लैंग्वेज, इंस्ट्रक्शन्स को दर्शाने के लिए 'ADD' या 'MOV' जैसे छोटे निमोनिक कोड का उपयोग करती है और उन्हें एग्जीक्यूटेबल मशीन कोड में बदलने के लिए एक विशिष्ट यूटिलिटी की आवश्यकता होती है?",
+    "options": [
+      "1. असेंबली लेवल लैंग्वेज",
+      "2. मशीन लेवल लैंग्वेज",
+      "3. हाई लेवल लैंग्वेज",
+      "4. मार्कअप लैंग्वेज"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which high-density optical storage format uses a 405 nm violet laser and can store up to 25 GB of data on a single layer disc?",
+    "options": [
+      "1. Compact Disc",
+      "2. DVD",
+      "3. Blu-ray Disc",
+      "4. LaserDisc"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "कौन-सा हाई-डेंसिटी ऑप्टिकल स्टोरेज फॉर्मेट 405 nm वायलेट लेज़र का उपयोग करता है और सिंगल-लेयर डिस्क पर 25 GB तक डेटा संग्रहीत कर सकता है?",
+    "options": [
+      "1. कॉम्पैक्ट डिस्क",
+      "2. DVD",
+      "3. ब्लू-रे डिस्क",
+      "4. लेज़रडिस्क"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which peripheral captures real-time video, converts it into a digital format and sends it to a computer for internet broadcasting?",
+    "options": [
+      "1. Webcam",
+      "2. Network Video Recorder",
+      "3. Graphics Tablet",
+      "4. Document Scanner"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "कौन-सा पेरिफेरल रियल-टाइम वीडियो कैप्चर करता है, उसे डिजिटल फॉर्मेट में बदलता है और इंटरनेट ब्रॉडकास्टिंग के लिए कंप्यूटर को भेजता है?",
+    "options": [
+      "1. वेबकैम",
+      "2. नेटवर्क वीडियो रिकॉर्डर",
+      "3. ग्राफिक्स टैबलेट",
+      "4. डॉक्यूमेंट स्कैनर"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which practice is generally recommended as the best approach for managing antivirus definition files to maintain defense against new threats?",
+    "options": [
+      "1. Updating them manually once every year",
+      "2. Enabling automatic updates to install definitions as soon as the vendor releases them",
+      "3. Downloading new definitions only after a virus infection is detected",
+      "4. Pausing updates temporarily when the computer slows down"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "नए खतरों से सुरक्षा बनाए रखने के लिए एंटीवायरस डेफिनिशन फाइलों को प्रबंधित करने की सर्वोत्तम पद्धति के रूप में सामान्यतः कौन-सा तरीका सुझाया जाता है?",
+    "options": [
+      "1. उन्हें प्रत्येक वर्ष एक बार मैन्युअल रूप से अपडेट करना",
+      "2. वेंडर द्वारा डेफिनिशन जारी करते ही उन्हें इंस्टॉल करने के लिए स्वचालित अपडेट सक्षम करना",
+      "3. वायरस इंफेक्शन का पता चलने के बाद ही नई डेफिनिशन डाउनलोड करना",
+      "4. कंप्यूटर धीमा होने पर अपडेट को अस्थायी रूप से रोकना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "After an action has been reversed by the Undo command in a Windows application, which command restores that action once again?",
+    "options": [
+      "1. Reset",
+      "2. Refresh",
+      "3. Redo",
+      "4. Replace"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Windows एप्लिकेशन में Undo कमांड द्वारा किसी क्रिया को पूर्ववत किए जाने के बाद, कौन-सा कमांड उस क्रिया को पुनः लागू करता है?",
+    "options": [
+      "1. Reset",
+      "2. Refresh",
+      "3. Redo",
+      "4. Replace"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "On a supported Windows PC where both features are enabled, which state generally consumes the least amount of steady-state electrical power while preserving the user's current session?",
+    "options": [
+      "1. Sleep mode",
+      "2. Hibernate mode",
+      "3. Screen saver mode",
+      "4. Locked mode"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "ऐसे समर्थित Windows PC पर, जिसमें दोनों फीचर सक्षम हैं, उपयोगकर्ता के वर्तमान सेशन को सुरक्षित रखते हुए कौन-सी स्थिति सामान्यतः स्थिर अवस्था में सबसे कम विद्यु त शक्ति का उपयोग करती है?",
+    "options": [
+      "1. Sleep mode",
+      "2. Hibernate mode",
+      "3. Screen saver mode",
+      "4. Locked mode"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Assuming ICMP traffic is permitted by network firewalls, which Windows command-line utility is used to send ICMP echo requests to test the basic IP reachability of another network device?",
+    "options": [
+      "1. ping",
+      "2. sfc",
+      "3. chkdsk",
+      "4. format"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "यह मानते हुए कि नेटवर्क फायरवॉल द्वारा ICMP ट्रैफिक की अनुमति है, किसी अन्य नेटवर्क डिवाइस की मूल IP पहुँच की जाँच करने के लिए ICMP echo request भेजने हेतु Windows की किस कमांड-लाइन यूटिलिटी का उपयोग किया जाता है?",
+    "options": [
+      "1. ping",
+      "2. sfc",
+      "3. chkdsk",
+      "4. format"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Windows 10, within which main category of the Windows Settings app can a user configure or change their default web browser?",
+    "options": [
+      "1. Task Manager",
+      "2. Default apps",
+      "3. Network & Internet",
+      "4. Disk Cleanup"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 में, Windows Settings ऐप की किस मुख्य कैटेगरी में उपयोगकर्ता अपना डिफ़ॉल्ट वेब ब्राउज़र कॉन्फ़िगर या बदल सकता है?",
+    "options": [
+      "1. Task Manager",
+      "2. Default apps",
+      "3. Network & Internet",
+      "4. Disk Cleanup"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "On a standard Windows operating system, which default keyboard shortcut opens the Downloads page in web browsers like Google Chrome and Microsoft Edge?",
+    "options": [
+      "1. Ctrl + H",
+      "2. Ctrl + D",
+      "3. Ctrl + J",
+      "4. Ctrl + S"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "मानक Windows ऑपरेटिंग सिस्टम पर, Google Chrome और Microsoft Edge जैसे वेब ब्राउज़र में Downloads पेज खोलने वाला डिफ़ॉल्ट कीबोर्ड शॉर्टकट कौन-सा है?",
+    "options": [
+      "1. Ctrl + H",
+      "2. Ctrl + D",
+      "3. Ctrl + J",
+      "4. Ctrl + S"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "What is the main purpose of a software 'patch'?",
+    "options": [
+      "1. To uninstall the software",
+      "2. To change the software's language",
+      "3. To fix bugs and security vulnerabilities",
+      "4. To format the disk"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "सॉफ्टवेयर 'patch' का मुख्य उद्देश्य क्या है?",
+    "options": [
+      "1. सॉफ्टवेयर को अनइंस्टॉल करना",
+      "2. सॉफ्टवेयर की भाषा बदलना",
+      "3. बग और सुरक्षा सुभेद्यताओं को ठीक करना",
+      "4. डिस्क को फॉर्मेट करना"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "What is the purpose of applying a 'Privacy Screen Filter' on a corporate laptop display?",
+    "options": [
+      "1. It encrypts the hard drive",
+      "2. It prevents 'shoulder surfing' by restricting the viewing angle",
+      "3. It blocks computer viruses",
+      "4. It increases screen brightness"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कॉर्पोरेट लैपटॉप डिस्प्ले पर 'Privacy Screen Filter' अप्लाई करने का क्या उद्देश्य है?",
+    "options": [
+      "1. यह हार्ड ड्राइव को एन्क्रिप्ट करता है",
+      "2. यह देखने के कोण को सीमित करके 'shoulder surfing' को रोकता है",
+      "3. यह कंप्यूटर वायरस को ब्लॉक करता है",
+      "4. यह स्क्रीन की ब्राइटनेस को बढ़ाता है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which file format is commonly used to share unformatted plain text across different operating systems without preserving document layout?",
+    "options": [
+      "1. DOCX",
+      "2. PDF",
+      "3. TXT",
+      "4. XLSX"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "डॉक्यूमेंट लेआउट सुरक्षित रखे बिना, अलग-अलग ऑपरेटिंग सिस्टमों में अनफॉर्मेटेड प्लेन टेक्स्ट साझा करने के लिए सामान्यतः किस फाइल फॉर्मेट का उपयोग किया जाता है?",
+    "options": [
+      "1. DOCX",
+      "2. PDF",
+      "3. TXT",
+      "4. XLSX"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If a desktop computer continuously emits a sequence of beeps during the Power-On Self-Test (POST) phase and fails to boot, what does this behavior generally indicate?",
+    "options": [
+      "1. The operating system requires an immediate software update.",
+      "2. A pre-boot hardware diagnostic code is being reported, which must be decoded using the system-vendor manual.",
+      "3. The local area network internet connection is completely unavailable.",
+      "4. An external peripheral, such as a printer, is out of paper."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "यदि कोई डेस्कटॉप कंप्यूटर Power-On Self-Test (POST) चरण के दौरान लगातार बीप की एक शृंखला उत्पन्न करता है और बूट नहीं होता, तो यह व्यवहार सामान्यतः क्या दर्शाता है?",
+    "options": [
+      "1. ऑपरेटिंग सिस्टम को तुरंत सॉफ्टवेयर अपडेट की आवश्यकता है।",
+      "2. प्री-बूट हार्डवेयर डायग्नोस्टिक कोड रिपोर्ट हो रहा है, जिसे सिस्टम-वेंडर मैन्युअल की सहायता से डिकोड करना आवश्यक है।",
+      "3. लोकल एरिया नेटवर्क का इंटरनेट कनेक्शन पूरी तरह अनुपलब्ध है।",
+      "4. प्रिंटर जैसे किसी बाहरी पेरिफेरल में कागज समाप्त हो गया है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In a Windows domain environment, what is the primary purpose of an administrator selecting the account option 'User must change password at next logon'?",
+    "options": [
+      "1. To permanently lock the user out of the domain network.",
+      "2. To force the user to replace an administrator-issued temporary password at their first sign-in.",
+      "3. To allow the user to bypass the domain's password complexity policy.",
+      "4. To permit the user to autonomously change their assigned network username."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows डोमेन एनवायरनमेंट में, एडमिनिस्ट्रेटर द्वारा अकाउंट विकल्प 'User must change password at next logon' चुनने का प्राथमिक उद्देश्य क्या है?",
+    "options": [
+      "1. उपयोगकर्ता को डोमेन नेटवर्क से स्थायी रूप से लॉक आउट करना।",
+      "2. उपयोगकर्ता को पहली बार साइन इन करते समय एडमिनिस्ट्रेटर द्वारा जारी अस्थायी पासवर्ड बदलने के लिए बाध्य करना।",
+      "3. उपयोगकर्ता को डोमेन की पासवर्ड कॉम्प्लेक्सिटी पॉलिसी बायपास करने देना।",
+      "4. उपयोगकर्ता को अपना निर्धारित नेटवर्क यूजरनेम स्वयं बदलने की अनुमति देना।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What is the process of restoring files from a ZIP archive called?",
+    "options": [
+      "1. Formatting",
+      "2. Extracting",
+      "3. Restoring",
+      "4. Encrypting"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "ZIP आर्काइव से फाइलों को रीस्टोर करने की प्रक्रिया क्या कहलाती है?",
+    "options": [
+      "1. फॉर्मेटिंग (Formatting)",
+      "2. एक्सट्रैक्टिंग (Extracting)",
+      "3. रिस्टोरिंग (Restoring)",
+      "4. एन्क्रिप्टिंग (Encrypting)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which of the following is a valid IPv4 address?",
+    "options": [
+      "1. 192.168.1.256",
+      "2. 172.16.25.10",
+      "3. 192.168.1.-5",
+      "4. 10.20.300.1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सा एक मान्य IPv4 एड्रेस है?",
+    "options": [
+      "1. 192.168.1.256",
+      "2. 172.16.25.10",
+      "3. 192.168.1.-5",
+      "4. 10.20.300.1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A suspicious executable is named svchost.exe and is located inside a user's Downloads folder rather than a normal Windows system location. What is the best interpretation?",
+    "options": [
+      "1. The filename proves that it is a genuine Windows process",
+      "2. The location is suspicious and warrants further investigation",
+      "3. Every executable in the Downloads folder is malicious",
+      "4. Windows filenames can never be used by malicious applications"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक संदिग्ध एक्जीक्यूटेबल फ़ाइल का नाम svchost.exe है, जो सामान्य विंडोज़ सिस्टम लोकेशन के बजाय यूज़र के 'डाउनलोड्स' फ़ोल्डर में मौजूद है। इसका सबसे सही मतलब क्या है?",
+    "options": [
+      "1. फ़ाइल का नाम साबित करता है कि यह एक असली विंडोज़ प्रोसेस है",
+      "2. इसकी लोकेशन संदिग्ध है और इस पर आगे जांच की जानी चाहिए",
+      "3. 'डाउनलोड्स' फ़ोल्डर में मौजूद हर एक्जीक्यूटेबल फ़ाइल नुकसानदेह (malicious) होती है",
+      "4. विंडोज़ फ़ाइल नामों का इस्तेमाल कभी भी नुकसानदेह ऐप्लिकेशन्स द्वारा नहीं किया जा सकता"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What is the primary effect on the Windows print queue when the 'Print Spooler' service is manually stopped through 'services.msc'?",
+    "options": [
+      "1. The printer speeds up the processing of all existing queued documents.",
+      "2. New and queued spooler jobs cannot be processed until the service restarts, though pages already buffered in the printer's memory may continue printing.",
+      "3. All queued documents are automatically converted and saved as PDF files.",
+      "4. The printer automatically switches to a black-and-white diagnostic printing mode."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "'services.msc' के माध्यम से 'Print Spooler' सर्विस को मैन्युअल रूप से रोकने पर Windows प्रिंट क्यू पर प्राथमिक प्रभाव क्या पड़ता है?",
+    "options": [
+      "1. प्रिंटर, कतार में मौजूद सभी डॉक्यूमेंट की प्रोसेसिंग तेज़ कर देता है।",
+      "2. सर्विस पुनः शुरू होने तक नए और कतार में मौजूद स्पूलर जॉब प्रोसेस नहीं हो सकते, हालाँकि प्रिंटर की मेमोरी में पहले से बफर किए गए पेज प्रिंट होते रह सकते हैं।",
+      "3. कतार में मौजूद सभी डॉक्यूमेंट स्वचालित रूप से PDF फाइल में बदलकर सेव हो जाते हैं।",
+      "4. प्रिंटर स्वचालित रूप से ब्लैक-एंड-व्हाइट डायग्नोस्टिक प्रिंटिंग मोड में चला जाता है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What is a major advantage of saving a document as a PDF?",
+    "options": [
+      "1. It always reduces the file size to the minimum possible.",
+      "2. It preserves the document's visual layout across devices.",
+      "3. It automatically prevents all unauthorized access.",
+      "4. It converts every document into editable text."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "किसी डॉक्यूमेंट को PDF के रूप में सेव करने का एक प्रमुख लाभ क्या है?",
+    "options": [
+      "1. यह हमेशा फाइल साइज़ को न्यूनतम संभव साइज़ तक कम कर देता है।",
+      "2. यह अलग-अलग डिवाइस पर डॉक्यूमेंट के विज़ुअल लेआउट को बनाए रखता है।",
+      "3. यह स्वचालित रूप से सभी अनधिकृत एक्सेस को रोक देता है।",
+      "4. यह प्रत्येक डॉक्यूमेंट को एडिट किए जा सकने वाले टेक्स्ट में बदल देता है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Microsoft Word 2019 (English language version) operating with default proofing and Editor settings, you encounter a blue double underline beneath a phrase. What does this specific indicator signify?",
+    "options": [
+      "1. A misspelled word",
+      "2. A potential grammatical or stylistic error",
+      "3. A broken hyperlink",
+      "4. A document formatting inconsistency"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "डिफ़ॉल्ट प्रूफिंग और Editor सेटिंग्स के साथ चल रहे Microsoft Word 2019 के अंग्रेज़ी भाषा संस्करण में, किसी वाक्यांश के नीचे नीली दोहरी अंडरलाइन दिखाई देती है। यह विशिष्ट संकेतक क्या दर्शाता है?",
+    "options": [
+      "1. गलत वर्तनी वाला शब्द",
+      "2. संभावित व्याकरण संबंधी या शैलीगत त्रुटि",
+      "3. खंडित हाइपरलिंक",
+      "4. डॉक्यूमेंट फॉर्मेटिंग में असंगति"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "You need to copy a complex set of font styles, colors, and sizes from a heading and apply it directly to three other subheadings in Word 2019. Which tool accomplishes this efficiently?",
+    "options": [
+      "1. Format Painter",
+      "2. Styles Pane",
+      "3. Find and Replace",
+      "4. Font Dialog Box"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "आपको Word 2019 में किसी हेडिंग (heading) से फॉन्ट स्टाइल, कलर और साइज के जटिल सेट को कॉपी करके तीन अन्य सबहेडिंग (subheading) पर सीधे अप्लाई करना है। कौन-सा टूल यह कार्य कुशलतापूर्वक करता है?",
+    "options": [
+      "1. Format Painter",
+      "2. Styles Pane",
+      "3. Find and Replace",
+      "4. Font Dialog Box"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Microsoft Word 2019, which Table Properties setting must you clear to keep a large table row intact on one page rather than split it across two pages?",
+    "options": [
+      "1. Allow row to break across pages",
+      "2. Repeat as header row",
+      "3. AutoFit to window",
+      "4. Preferred row height"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "MS Word 2019 में, जब आप चाहते हैं कि किसी बड़ी टेबल की रो (row), दो पेजों में विभाजित होने के बजाय एक ही पेज पर पूरी तरह बनी रहे, तो Table Properties की किस सेटिंग को अनचेक (uncheck) करना चाहिए?",
+    "options": [
+      "1. Allow row to break across pages",
+      "2. Repeat as header row",
+      "3. AutoFit to window",
+      "4. Preferred row height"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Word 2019, Chapter 2 begins on a new page and must have a header different from Chapter 1. Which procedure should you follow?",
+    "options": [
+      "1. Insert a Continuous Section Break and disable 'Link to Previous'",
+      "2. Insert a standard Page Break and choose 'Different First Page'",
+      "3. Use the Format Painter on the Header text",
+      "4. Change the Document Theme settings"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Word 2019 में, डॉक्यूमेंट का Chapter 2 एक नए पेज पर शुरू होता है और उसमें Chapter 1 से भिन्न हेडर होना चाहिए। आपको कौन-सी प्रक्रिया अपनानी चाहिए?",
+    "options": [
+      "1. Continuous Section Break इंसर्ट कीजिए और 'Link to Previous' को डिसेबल कीजिए",
+      "2. मानक Page Break इंसर्ट कीजिए और 'Different First Page' चुनिए",
+      "3. Header टेक्स्ट पर Format Painter का उपयोग कीजिए",
+      "4. Document Theme सेटिंग्स बदल दीजिए"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Word 2019, if a { DATE } field code is inserted into the footer of a locally saved document, which specific actions will typically trigger this field to automatically refresh its displayed value under default settings?",
+    "options": [
+      "1. Opening the document or entering the Print Preview screen",
+      "2. Typing a new paragraph or pressing the Enter key",
+      "3. Minimizing the Word application window to the taskbar",
+      "4. Changing the font color of the document's body text"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Word 2019 में, यदि स्थानीय रूप से सेव किए गए डॉक्यूमेंट के फुटर में { DATE } फील्ड कोड इंसर्ट किया गया है, तो डिफ़ॉल्ट सेटिंग्स के अंतर्गत कौन-सी विशिष्ट क्रियाएँ सामान्यतः इस फील्ड के प्रदर्शित मान को स्वचालित रूप से रिफ्रेश करती हैं?",
+    "options": [
+      "1. डॉक्यूमेंट खोलना या Print Preview स्क्रीन में जाना",
+      "2. नया पैराग्राफ टाइप करना या Enter Key दबाना",
+      "3. Word एप्लिकेशन विंडो को टास्कबार पर मिनिमाइज़ करना",
+      "4. डॉक्यूमेंट के मुख्य टेक्स्ट का फॉन्ट कलर बदलना"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "During a Mail Merge in Word 2019, which specific feature allows you to preview exactly how the individual names and addresses will look on the letters before actually printing them?",
+    "options": [
+      "1. Preview Results",
+      "2. Match Fields",
+      "3. Highlight Merge Fields",
+      "4. Find Recipient"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Word 2019 में Mail Merge के दौरान, कौन-सा विशिष्ट फीचर वास्तविक प्रिंटिंग से पहले यह प्रीव्यू करने देता है कि पत्रों पर अलग-अलग नाम और पते ठीक किस प्रकार दिखाई देंगे?",
+    "options": [
+      "1. Preview Results",
+      "2. Match Fields",
+      "3. Highlight Merge Fields",
+      "4. Find Recipient"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "While typing a document in MS Word 2019, which keyboard shortcut explicitly undoes the very last action or typing mistake you made?",
+    "options": [
+      "1. Ctrl + Y",
+      "2. Ctrl + Z",
+      "3. Ctrl + X",
+      "4. Ctrl + U"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "MS Word 2019 में डॉक्यूमेंट टाइप करते समय कौन-सा कीबोर्ड शॉर्टकट, आपके द्वारा की गई सबसे अंतिम क्रिया या टाइपिंग की गलती को स्पष्ट रूप से Undo करने की सुविधा देता है?",
+    "options": [
+      "1. Ctrl + Y",
+      "2. Ctrl + Z",
+      "3. Ctrl + X",
+      "4. Ctrl + U"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Excel 2019, assuming the computer's regional settings are configured to the US date format (MM/DD/YYYY), if you type '1/2' directly into an unformatted cell and press Enter, how will Excel interpret and store this entry in its backend?",
+    "options": [
+      "1. As a decimal number with a value of 0.5",
+      "2. As a date serial number representing January 2 of the current year",
+      "3. As a literal text string exactly matching \"1/2\"",
+      "4. As a division formula resulting in a syntax error"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में, यह मानते हुए कि कंप्यूटर की रीजनल सेटिंग्स US दिनांक फॉर्मेट (MM/DD/YYYY) पर कॉन्फ़िगर हैं, यदि आप किसी अनफॉर्मेटेड सेल में सीधे '1/2' टाइप करके Enter प्रेस करते हैं, तो Excel इस एंट्री को बैकएंड में किस प्रकार इंटरप्रेट और स्टोर करेगा?",
+    "options": [
+      "1. 0.5 मान वाली दशमलव संख्या के रूप में",
+      "2. वर्तमान वर्ष की 2 जनवरी को दर्शाने वाले दिनांक सीरियल नंबर के रूप में",
+      "3. ठीक '1/2' से मेल खाने वाली लिटरल टेक्स्ट स्ट्रिंग के रूप में",
+      "4. सिंटैक्स त्रुटि उत्पन्न करने वाले डिवीज़न फॉर्मूले के रूप में"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Excel 2019, which of the following functions is specifically used to combine text from multiple ranges or cells into one continuous string without automatically inserting delimiters?",
+    "options": [
+      "1. =VLOOKUP()",
+      "2. =CONCAT()",
+      "3. =PROPER()",
+      "4. =SUBSTITUTE()"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में, निम्नलिखित में से किस फंक्शन का उपयोग विशेष रूप से कई रेंज या सेल के टेक्स्ट को बिना स्वतः डिलिमिटर इंसर्ट किए एक निरंतर स्ट्रिंग में संयोजित करने के लिए किया जाता है?",
+    "options": [
+      "1. =VLOOKUP()",
+      "2. =CONCAT()",
+      "3. =PROPER()",
+      "4. =SUBSTITUTE()"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "You want an Excel formula to always multiply the relative value in column B by a fixed tax rate located exactly in cell F1, even when the formula is dragged downwards. How must you write the reference for F1?",
+    "options": [
+      "1. F1",
+      "2. $F$1",
+      "3. F$1",
+      "4. &F&1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "आप चाहते हैं कि किसी Excel फॉर्मूले को नीचे की ओर ड्रैग करने पर भी वह कॉलम B के रिलेटिव मान को ठीक सेल F1 में स्थित निश्चित टैक्स दर से हमेशा गुणा करे। F1 का रेफरेंस किस प्रकार लिखा जाना चाहिए?",
+    "options": [
+      "1. F1",
+      "2. $F$1",
+      "3. F$1",
+      "4. &F&1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In the Excel 2019 desktop application, under default Trust Center settings, when you open an untrusted macro enabled workbook and a yellow Security Warning appears with an 'Enable Content' button, what action has Excel taken regarding the macros?",
+    "options": [
+      "1. It has deleted the macro permanently",
+      "2. It has run the macro in a sandbox",
+      "3. It has disabled the macro execution",
+      "4. It has automatically converted the file to .xlsx"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Excel 2019 डेस्कटॉप एप्लिकेशन में, डिफ़ॉल्ट 'ट्रस्ट सेंटर' (Trust Center) सेटिंग्स के तहत, जब आप किसी ऐसे मैक्रो-सक्षम (macro-enabled) वर्कबुक को खोलते हैं जो भरोसेमंद नहीं है, और 'इनेबल कंटेंट' (Enable Content) बटन के साथ एक पीली 'सिक्योरिटी वार्निंग' (Security Warning) दिखाई देती है, तो Excel ने मैक्रोज़ के संबंध में क्या कार्रवाई की है?",
+    "options": [
+      "1. इसने मैक्रो को स्थायी रूप से हटा दिया है",
+      "2. इसने मैक्रो को एक सैंडबॉक्स (sandbox) में चलाया है",
+      "3. इसने मैक्रो के निष्पादन (execution) को अक्षम (disable) कर दिया है",
+      "4. इसने फ़ाइल को अपने आप .xlsx में बदल दिया है"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "When you format a dataset as an official Table in Excel 2019, what specific referencing style is automatically applied when you create a formula within that table?",
+    "options": [
+      "1. Absolute Referencing",
+      "2. Structured Referencing",
+      "3. 3D Referencing",
+      "4. Circular Referencing"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में किसी डेटासेट को आधिकारिक Table के रूप में फॉर्मेट करने पर, उस टेबल के भीतर फॉर्मूला क्रिएट करते समय कौन-सी विशिष्ट रेफरेंसिंग स्टाइल स्वचालित रूप से अप्लाई होती है?",
+    "options": [
+      "1. Absolute Referencing",
+      "2. Structured Referencing",
+      "3. 3D Referencing",
+      "4. Circular Referencing"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which type of chart is commonly used to track the start and end dates of multiple overlapping project tasks on a timeline?",
+    "options": [
+      "1. Waterfall Chart",
+      "2. Gantt Chart",
+      "3. Radar Chart",
+      "4. Pareto Chart"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "टाइमलाइन पर एक-दूसरे के साथ ओवरलैप होने वाले कई प्रोजेक्ट कार्यों की शुरुआत और समाप्ति तिथियों को ट्रैक करने के लिए आमतौर पर किस प्रकार के चार्ट का उपयोग किया जाता है?",
+    "options": [
+      "1. वॉटरफॉल चार्ट",
+      "2. गैंट चार्ट",
+      "3. रडार चार्ट",
+      "4. पारेटो चार्ट"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "During a live PowerPoint 2019 presentation on a dual-monitor setup, which specific viewing mode allows the audience to see only the slides while the presenter privately sees their notes and upcoming slides?",
+    "options": [
+      "1. Reading View",
+      "2. Slide Sorter View",
+      "3. Presenter View",
+      "4. Outline View"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "डुअल-मॉनिटर सेटअप पर लाइव PowerPoint 2019 प्रेज़ेंटेज़ेंटेशन के दौरान, कौन-सा विशिष्ट व्यूइंग मोड दर्शकों को केवल स्लाइडें दिखाता है, जबकि प्रस्तुतकर्ता को निजी रूप से अपने नोट्स और आगामी स्लाइडें दिखाई देती हैं?",
+    "options": [
+      "1. Reading View",
+      "2. Slide Sorter View",
+      "3. Presenter View",
+      "4. Outline View"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Excel 2019 using default Windows shortcuts, if the active cell is at the top of a nonblank contiguous column range, which keyboard shortcut extends the selection from that active cell down to the bottom edge of that data block?",
+    "options": [
+      "1. Ctrl + Shift + Down Arrow",
+      "2. Alt + Enter",
+      "3. Ctrl + Page Down",
+      "4. Shift + Spacebar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Excel 2019 में, डिफ़ॉल्ट Windows शॉर्टकट्स का उपयोग करते हुए, यदि सक्रिय सेल (active cell) किसी ऐसे कॉलम रेंज (जो खाली नहीं है और लगातार है) के सबसे ऊपर स्थित है, तो किस कीबोर्ड शॉर्टकट का उपयोग करके उस सक्रिय सेल से डेटा ब्लॉक के निचले किनारे तक चयन (selection) को बढ़ाया जा सकता है?",
+    "options": [
+      "1. Ctrl + Shift + Down Arrow",
+      "2. Alt + Enter",
+      "3. Ctrl + Page Down",
+      "4. Shift + Spacebar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "When using Google Search, if you want to restrict your search results to PDF files about climate change, which of the following official operators should you include in your search query?",
+    "options": [
+      "1. suffix:pdf",
+      "2. format=pdf",
+      "3. filetype:pdf",
+      "4. type:pdf"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Google Search का उपयोग करते समय, यदि आप जलवायु परिवर्तन से संबंधित PDF फाइलों तक अपने सर्च रिज़ल्ट सीमित करना चाहते हैं, तो निम्नलिखित में से कौन-सा आधिकारिक ऑपरेटर अपनी सर्च क्वेरी में शामिल करना चाहिए?",
+    "options": [
+      "1. suffix:pdf",
+      "2. format=pdf",
+      "3. filetype:pdf",
+      "4. type:pdf"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A student has completed a 500 MB video assignment. When submitting it to a teacher using a personal Gmail account, what is the most significant immediate obstacle?",
+    "options": [
+      "1. The file type is incompatible with email protocols",
+      "2. The file exceeds the typical email attachment size limit",
+      "3. The video will automatically be converted to audio",
+      "4. The upload will require advanced administrative privileges"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक विद्यार्थी ने 500 MB का वीडियो असाइनमेंट पूरा किया है। इसे व्यक्तिगत Gmail ईमेल क्लाइंट के माध्यम से शिक्षक को भेजते समय अपलोडिंग से संबंधित सबसे महत्वपूर्ण बाधा क्या होगी?",
+    "options": [
+      "1. फाइल प्रकार ईमेल प्रोटोकॉल के साथ असंगत है",
+      "2. फाइल सामान्य ईमेल अटैचमेंट साइज सीमा से अधिक है",
+      "3. वीडियो स्वचालित रूप से ऑडियो में बदल जाएगा",
+      "4. अपलोड के लिए उन्नत एडमिनिस्ट्रेटिव विशेषाधिकारों की आवश्यकता होगी"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which of the following actions constitutes a 'download' occurring on a user's computer?",
+    "options": [
+      "1. Typing a new blog post into a web editor",
+      "2. Sending a compressed zip file to a colleague via email",
+      "3. Saving a software installer from a website to the local Downloads folder",
+      "4. Filling out an online registration form"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "निम्नलिखित में से कौन-सी क्रिया, उपयोगकर्ता के कंप्यूटर पर होने वाले 'download' को दर्शाती है?",
+    "options": [
+      "1. वेब एडिटर में नया ब्लॉग पोस्ट टाइप करना",
+      "2. ईमेल के माध्यम से सहकर्मी को कंप्रेस्ड zip फाइल भेजना",
+      "3. वेबसाइट से सॉफ्टवेयर इंस्टॉलर को स्थानीय Downloads फोल्डर में सेव करना",
+      "4. ऑनलाइन रजिस्ट्रेशन फॉर्म भरना"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In a web browser like Chrome or Edge, what is the primary function of the 'Incognito' or 'InPrivate' browsing mode?",
+    "options": [
+      "1. To encrypt network traffic from the internet service provider",
+      "2. To avoid retaining local browsing history and site data after the private session ends",
+      "3. To bypass government website-blocking firewalls",
+      "4. To stop websites from detecting the user’s physical location"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Chrome या Edge जैसे वेब ब्राउज़र में 'Incognito' या 'InPrivate' ब्राउज़िंग मोड का प्राथमिक कार्य क्या है?",
+    "options": [
+      "1. इंटरनेट सेवा प्रदाता से नेटवर्क ट्रैफिक को एन्क्रिप्ट करना",
+      "2. प्राइवेट सेशन समाप्त होने के बाद स्थानीय ब्राउज़िंग हिस्ट्री और साइट डेटा को सुरक्षित न रखना",
+      "3. सरकारी वेबसाइट-ब्लॉकिंग फायरवॉल को बायपास करना",
+      "4. वेबसाइटों को उपयोगकर्ता की भौतिक लोकेशन का पता लगाने से रोकना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When you configure a desktop email client such as Microsoft Outlook to use IMAP instead of POP3, what is the main advantage for your mailbox data?",
+    "options": [
+      "1. Emails are permanently downloaded and deleted from the server",
+      "2. Emails remain synchronized across all your devices and the server",
+      "3. Emails are delivered without requiring an internet connection",
+      "4. Emails are automatically translated to your local language"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "जब आप MS Outlook जैसे डेस्कटॉप ईमेल क्लाइंट को POP3 के बजाय IMAP का उपयोग करके कॉन्फ़िगर करते हैं, तो मेलबॉक्स डेटा से संबंधित मुख्य लाभ क्या है?",
+    "options": [
+      "1. ईमेल स्थायी रूप से डाउनलोड होकर सर्वर से डिलीट हो जाते हैं",
+      "2. ईमेल आपके सभी डिवाइस और सर्वर पर सिंक्रोनाइज़ रहते हैं",
+      "3. ईमेल इंटरनेट कनेक्शन के बिना डिलीवर होते हैं",
+      "4. ईमेल स्वचालित रूप से आपकी स्थानीय भाषा में अनुवादित होते हैं"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "During a professional video conference, a participant experiences a severe echo and high-pitched feedback loop whenever they speak. What is the most common cause of this issue?",
+    "options": [
+      "1. The video camera resolution is set too high",
+      "2. Their internet connection speed is too slow",
+      "3. Audio from their speakers is feeding directly back into their unmuted microphone",
+      "4. The meeting host has locked the chat window"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "व्यावसायिक वीडियो कॉन्फ्रेंस के दौरान, किसी प्रतिभागी को बोलते समय तेज़ इको और ऊँची पिच वाला फीडबैक लूप सुनाई देता है। इस समस्या का सबसे सामान्य कारण क्या है?",
+    "options": [
+      "1. वीडियो कैमरे का रेज़ोल्यूशन बहुत अधिक पर सेट है",
+      "2. इंटरनेट कनेक्शन की स्पीड बहुत धीमी है",
+      "3. स्पीकर से निकलने वाला ऑडियो सीधे अनम्यूट माइक्रोफोन में वापस जा रहा है",
+      "4. मीटिंग होस्ट ने चैट विंडो लॉक कर दी है"
+    ],
+    "answer": 2
+  }
+],
+
+  "13th November 2026 - Shift1": [
   {
     "q": "Which component formed the core processing hardware of the second generation of computers, replacing the vacuum tubes used previously?",
     "options": [
