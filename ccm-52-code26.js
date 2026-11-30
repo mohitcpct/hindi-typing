@@ -1043,6 +1043,1050 @@
   }
 ],
 
+  "14th November 2026 - Shift2": [
+  {
+    "q": "Which input device features a flat, pressure-sensitive surface allowing digital artists to draw or trace images using a dedicated stylus?",
+    "options": [
+      "1. Graphics Tablet",
+      "2. Touchpad",
+      "3. Trackball",
+      "4. Scanner"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "कौन-सा इनपुट डिवाइस एक समतल, प्रेशर-सेंसिसेंटिव सतह से युक्त होता है, जिसकी सहायता से डिजिटल कलाकार एक विशेष स्टाइलस का उपयोग करके इमेज बना या ट्रेस कर सकते हैं?",
+    "options": [
+      "1. ग्राफिक्स टैबलेट",
+      "2. टचपैड",
+      "3. ट्रैकबॉल",
+      "4. स्कैनर"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Unlike traditional magnetic drives, which type of non-volatile memory do solid-state drives use to store data electronically?",
+    "options": [
+      "1. NAND Flash Memory",
+      "2. Magnetic Platter",
+      "3. Optical Disc",
+      "4. SRAM Memory"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "पारंपरिक मैग्नेटिक ड्राइव के विपरीत, सॉलिड-स्टेट ड्राइव डेटा को इलेक्ट्रॉ निक रूप से स्टोर करने के लिए किस प्रकार की नॉन वोलेटाइल मेमोरी का उपयोग करती हैं?",
+    "options": [
+      "1. NAND फ्लैश मेमोरी",
+      "2. मैग्नेटिक प्लैटर",
+      "3. ऑप्टिकल डिस्क",
+      "4. SRAM मेमोरी"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In factory-pressed read-only optical discs, such as standard CD-ROMs and DVD-ROMs, the microscopic pits and lands are physically moulded into a substrate made of which material?",
+    "options": [
+      "1. Magnetic Tape",
+      "2. Polycarbonate Plastic",
+      "3. Silicon Wafer",
+      "4. Aluminium Platter"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "फैक्ट्री में प्रेस की गई रीड-ओनली ऑप्टिकल डिस्क, जैसे मानक CD-ROM और DVD-ROM, में सूक्ष्म पिट्स (pits) और लैंड्स (lands) को किस सामग्री से बने सब्सट्रेट में भौतिक रूप से ढाला जाता है?",
+    "options": [
+      "1. मैग्नेटिक टेप",
+      "2. पॉलीकार्बोनेट प्लास्टिक",
+      "3. सिलिकॉन वेफर",
+      "4. एल्युमिनियम प्लैटर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which optical-disc format supports a dual-layer configuration with a storage capacity of up to 8.5 GB on a single side?",
+    "options": [
+      "1. Compact Disc",
+      "2. DVD",
+      "3. Floppy Disk",
+      "4. Zip Disk"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन-सा ऑप्टिकल डिस्क फॉर्मेट एक साइड पर 8.5 GB तक की स्टोरेज क्षमता वाले डुअल-लेयर कॉन्फ़िगरेशन को सपोर्ट करता है?",
+    "options": [
+      "1. कॉम्पैक्ट डिस्क",
+      "2. DVD",
+      "3. फ्लॉपी डिस्क",
+      "4. ज़िप डिस्क"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which optical-disc format was introduced as a successor to DVD and was designed to store and play high-definition video at resolutions up to 1080p?",
+    "options": [
+      "1. Blu-ray Disc (BD)",
+      "2. Compact Disc (CD)",
+      "3. Ultra HD Blu-ray",
+      "4. MiniDisc (MD)"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "किस ऑप्टिकल डिस्क फॉर्मेट को DVD के उत्तराधिकारी के रूप में पेश किया गया था और 1080p तक के हाई-डेफिनिशन वीडियो को स्टोर तथा प्ले करने के लिए डिज़ाइन किया गया था?",
+    "options": [
+      "1. ब्लू-रे डिस्क (BD)",
+      "2. कॉम्पैक्ट डिस्क (CD)",
+      "3. अल्ट्रा एचडी ब्लू-रे",
+      "4. मिनीडिस्क (MD)"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which type of USB connector features a fully reversible design, allowing you to plug it into a device either way without worrying about it being upside down?",
+    "options": [
+      "1. Micro USB",
+      "2. Mini USB",
+      "3. USB Type-C",
+      "4. USB Type-A"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "किस प्रकार के USB कनेक्टर का डिज़ाइन पूर्णतः रिवर्सिबल होता है, जिससे इसे डिवाइस में उल्टा-सीधा होने की चिंता किए बिना किसी भी ओर से लगाया जा सकता है?",
+    "options": [
+      "1. माइक्रो USB",
+      "2. मिनी USB",
+      "3. USB टाइप-C",
+      "4. USB टाइप-A"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A user opens the laptop’s Bluetooth settings and pairs a wireless mouse without connecting a USB receiver. Which technology is used for this connection?",
+    "options": [
+      "1. Bluetooth",
+      "2. Infrared",
+      "3. Wired USB",
+      "4. Ethernet"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक यूज़र लैपटॉप की ब्लूटूथ सेटिंग्स खोलकर, बिना USB रिसीवर कनेक्ट किए, वायरलेस माउस को पेयर करता है। इस कनेक्शन में किस टेक्नोलॉजी का उपयोग किया जाता है?",
+    "options": [
+      "1. ब्लूटूथ",
+      "2. इन्फ्रारेड",
+      "3. वायर्ड USB",
+      "4. ईथरनेट"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In conventional CMOS digital logic, logic 0 and logic 1 are represented by LOW and HIGH ranges of which electrical quantity?",
+    "options": [
+      "1. Voltage",
+      "2. Magnetic orientation",
+      "3. Clock frequency",
+      "4. Temperature"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "पारंपरिक CMOS डिजिटल लॉजिक में, लॉजिक 0 और लॉजिक 1 को किस विद्यु त राशि की LOW और HIGH रेंज द्वारा दर्शाया जाता है?",
+    "options": [
+      "1. वोल्टेज",
+      "2. मैग्नेटिक ओरिएंटेशन",
+      "3. क्लॉक फ़्रीक्वेंसी",
+      "4. तापमान"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Under the standard 7-bit ASCII encoding scheme, how many distinct characters and control codes can be represented?",
+    "options": [
+      "1. 64 combinations",
+      "2. 128 combinations",
+      "3. 256 combinations",
+      "4. 512 combinations"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "स्टैंडर्ड 7-बिट ASCII एन्कोडिंग स्कीम के अंतर्गत कितने भिन्न कैरेक्टर और कंट्रो ल कोड दर्शाए जा सकते हैं? Options :",
+    "options": [
+      "1. 64 कॉम्बिनेशन",
+      "2. 128 कॉम्बिनेशन",
+      "3. 256 कॉम्बिनेशन",
+      "4. 512 कॉम्बिनेशन"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "An executable contains machine instructions compiled for the x86-64 instruction set. Assuming that the operating system interface and executable format are otherwise compatible, why can an ARM processor not execute these instructions natively without emulation or binary translation?",
+    "options": [
+      "1. Network protocol incompatibility",
+      "2. Instruction-set architecture incompatibility",
+      "3. Insufficient memory capacity",
+      "4. Software-licensing restrictions"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक निष्पादन योग्य में x86-64 निर्देश सेट के लिए संकलित मशीन निर्देश शामिल हैं। यह मानते हुए कि ऑपरेटिंग-सिस्टम इंटरफ़ेस और निष्पादन योग्य प्रारूप अन्यथा संगत हैं, एक एआरएम प्रोसेसर इन निर्देशों को अनुकरण या बाइनरी अनुवाद के बिना मूल रूप से निष्पादित क्यों नहीं कर सकता है?",
+    "options": [
+      "1. नेटवर्क प्रोटोकॉल असंगति",
+      "2. निर्देश-सेट आर्किटेक्चर असंगति",
+      "3. अपर्याप्त स्मृति क्षमता",
+      "4. सॉफ़्टवेयर-लाइसेंसिंसें सिंग प्रतिबंध"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which utility translates mnemonic-based assembly language source code into machine instructions? Options :",
+    "options": [
+      "1. Interpreter",
+      "2. Compiler",
+      "3. Assembler",
+      "4. Debugger"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "कौन-सी यूटिलिटी निमोनिक-आधारित असेंबली लैंग्वेज सोर्स कोड को मशीन इंस्ट्रक्शन में ट्रां सलेट करती है? Options :",
+    "options": [
+      "1. इंटरप्रेटर (Interpreter)",
+      "2. कंपाइलर (Compiler)",
+      "3. असेंबलर (Assembler)",
+      "4. डीबगर (Debugger)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In a source-based interpreted workflow, a developer edits a program and runs the updated source directly through the interpreter. Compared with a conventional ahead-of-time compiled workflow, what is the primary prototyping advantage of this approach?",
+    "options": [
+      "1. It automatically creates a standalone native executable that requires no language runtime.",
+      "2. It statically links all external libraries into one deployable file before every test.",
+      "3. It allows source-code changes to be tested without first performing a separate native build step.",
+      "4. It converts the entire program into target-specific machine code before execution."
+    ],
+    "answer": 2
+  },
+  {
+    "q": "सोर्स-आधारित इंटरप्रेटेड वर्कफ़्लो में डेवलपर प्रोग्राम में बदलाव करता है और अपडेट किए गए सोर्स को सीधे इंटरप्रेटर के माध्यम से चलाता है। पारंपरिक अहेड-ऑफ-टाइम (AOT) कंपाइल्ड वर्कफ़्लो की तुलना में प्रोटोटाइपिंग के लिए इस तरीके का प्राथमिक लाभ क्या है?",
+    "options": [
+      "1. यह अपने-आप एक स्टैंडअलोन नेटिव एक्ज़ीक्यूटेबल बनाता है, जिसके लिए किसी लैंग्वेज रनटाइम की आवश्यकता नहीं होती।",
+      "2. यह प्रत्येक टेस्ट से पहले सभी बाहरी लाइब्रेरी को एक डिप्लॉय करने योग्य फ़ाइल में स्टैटिक रूप से लिंक करता है।",
+      "3. यह पहले अलग से नेटिव बिल्ड किए बिना सोर्स कोड में किए गए बदलावों को टेस्ट करने की सुविधा देता है।",
+      "4. यह निष्पादन से पहले पूरे प्रोग्राम को टार्गेट-विशिष्ट मशीन कोड में बदलता है।"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In a conventional C++ build process, which file is normally produced from each compiled translation unit and then supplied to the linker?",
+    "options": [
+      "1. Source Code File",
+      "2. Assembly source file",
+      "3. Object file",
+      "4. Executable file"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "पारंपरिक C++ बिल्ड प्रक्रिया में, प्रत्येक कंपाइल की गई ट्रांसलेशन यूनिट से सामान्यतः कौन-सी फ़ाइल बनती है, जिसे बाद में लिंकर को दिया जाता है?",
+    "options": [
+      "1. सोर्स कोड फ़ाइल",
+      "2. असेंबली स्रोत फ़ाइल",
+      "3. ऑब्जेक्ट फ़ाइल",
+      "4. एक्ज़ीक्यूटेबल फ़ाइल"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A standards-conforming C++ program uses no platform-specific APIs or other platform-dependent features, and its required C++ standard-library facilities are available on both Windows and macOS. What primarily allows the same source code to be built separately as a native executable for each operating system?",
+    "options": [
+      "1. The source code already contains universal machine instructions that every processor and operating system can execute.",
+      "2. A toolchain for each target compiles and links the source against the target platform’s architecture, libraries, and executable format.",
+      "3. Windows and macOS use identical kernels, system calls, libraries, and executable formats.",
+      "4. High-level C++ source code bypasses the operating system and directly controls the hardware."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक मानक-अनुरूप C++ प्रोग्राम किसी प्लेटफ़ॉर्म-विशिष्ट API या अन्य प्लेटफ़ॉर्म-निर्भर फीचर का उपयोग नहीं करता है। उसके लिए आवश्यक C++ स्टैंडर्ड लाइब्रेरी सुविधाएँ Windows और macOS दोनों पर उपलब्ध हैं। समान सोर्स कोड को प्रत्येक ऑपरेटिंग सिस्टम के लिए अलग नेटिव एक्ज़ीक्यूटेबल के रूप में बिल्ड करना मुख्य रूप से किस कारण संभव होता है? Options :",
+    "options": [
+      "1. सोर्स कोड में पहले से ही ऐसे सार्वभौमिक मशीन निर्देश होते हैं, जिन्हें प्रत्येक प्रोसेसर और ऑपरेटिंग सिस्टम चला सकता है।",
+      "2. प्रत्येक टार्गेट के लिए टूलचेन, उस प्लेटफ़ॉर्म के आर्किटेक्चर, लाइब्रेरी और एक्ज़ीक्यूटेबल फॉर्मेट के अनुसार सोर्स को कंपाइल और लिंक करता है।",
+      "3. Windows और macOS एक जैसे कर्नेल, सिस्टम कॉल, लाइब्रेरी और एक्ज़ीक्यूटेबल फॉर्मेट का उपयोग करते हैं।",
+      "4. हाई-लेवल C++ सोर्स कोड ऑपरेटिंग सिस्टम को बायपास करके सीधे हार्डवेयर को नियंत्रित करता है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which type of small, high-speed, volatile memory located in or close to the processor stores copies of frequently accessed data and instructions to reduce the average time needed to access them?",
+    "options": [
+      "1. Virtual Memory",
+      "2. Cache Memory",
+      "3. Secondary Memory",
+      "4. Flash Memory"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "प्रोसेसर में या उसके निकट स्थित कौन-सी छोटी, हाई-स्पीड और वोलेटाइल मेमोरी बार-बार एक्सेस किए जाने वाले डेटा तथा निर्देशों की कॉपी स्टोर करती है, जिससे उन्हें एक्सेस करने में लगने वाला औसत समय कम होता है? Options :",
+    "options": [
+      "1. वर्चुअल मेमोरी (Virtual Memory)",
+      "2. कैश मेमोरी (Cache Memory)",
+      "3. सेकेंडरी मेमोरी (Secondary Memory)",
+      "4. फ़्लैश मेमोरी (Flash Memory)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Windows 10, if an installed desktop program does not appear under Apps & features, which built-in location should you check next to uninstall it?",
+    "options": [
+      "1. Control Panel > Programs and Features",
+      "2. Desktop shortcut properties",
+      "3. Disk Management",
+      "4. Recycle Bin"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Windows 10 में, यदि कोई इंस्टॉल किया गया डेस्कटॉप प्रोग्राम Apps & features में दिखाई नहीं देता है, तो उसे अनइंस्टॉल करने के लिए अगली बार किस बिल्ट-इन लोकेशन की जाँच करनी चाहिए?",
+    "options": [
+      "1. Control Panel > Programs and Features",
+      "2. डेस्कटॉप शॉर्टकट प्रॉपर्टीज",
+      "3. Disk Management",
+      "4. Recycle Bin"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which Windows interface provides a consolidated list to view, update, and manage drivers for all connected hardware devices?",
+    "options": [
+      "1. Task Manager",
+      "2. Device Manager",
+      "3. Event Viewer",
+      "4. Disk Management"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन-सा Windows इंटरफ़ेस सभी कनेक्टेड हार्डवेयर डिवाइस के ड्राइवर देखने, अपडेट करने और मैनेज करने के लिए एक समेकित सूची प्रदान करता है?",
+    "options": [
+      "1. टास्क मैनेजर (Task Manager)",
+      "2. डिवाइस मैनेजर (Device Manager)",
+      "3. इवेंट व्यूअर (Event Viewer)",
+      "4. डिस्क मैनेजमेंट (Disk Management)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When creating a long, unique password, what can adding unpredictable special characters such as !, @, or # do? Options :",
+    "options": [
+      "1. Reduce the password’s length",
+      "2. Increase the range of possible character combinations",
+      "3. Encrypt the computer’s hard drive",
+      "4. Enable passwordless sign-in"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक लंबा और यूनिक पासवर्ड बनाते समय !, @ या # जैसे अप्रत्याशित स्पेशल कैरेक्टर्स जोड़ने से क्या हो सकता है? Options :",
+    "options": [
+      "1. पासवर्ड की लंबाई कम हो सकती है",
+      "2. संभावित कैरेक्टर कॉम्बिनेशंस की संख्या बढ़ सकती है",
+      "3. कंप्यूटर की हार्ड ड्राइव एन्क्रिप्ट हो सकती है",
+      "4. पासवर्डलेस साइन-इन चालू हो सकता है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Windows 10, which troubleshooter, available under Start > Settings > Network & Internet > Status, is used to automatically diagnose common network-connection problems?",
+    "options": [
+      "1. Network troubleshooter",
+      "2. Printer troubleshooter",
+      "3. Video Playback troubleshooter",
+      "4. Program Compatibility troubleshooter"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Windows 10 में Start > Settings > Network & Internet > Status के अंतर्गत उपलब्ध किस ट्रबलशूटर का उपयोग सामान्य नेटवर्क कनेक्शन समस्याओं का अपने-आप निदान करने के लिए किया जाता है?",
+    "options": [
+      "1. नेटवर्क ट्रबलशूटर",
+      "2. प्रिंटर ट्रबलशूटर",
+      "3. वीडियो प्लेबैक ट्रबलशूटर",
+      "4. प्रोग्राम कम्पैटिबिलिटी ट्रबलशूटर"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Using the default Windows keyboard shortcuts in File Explorer, which sequence copies a selected file and pastes a copy into an opened destination folder on a writable USB drive?",
+    "options": [
+      "1. Ctrl + C, then Ctrl + V",
+      "2. Ctrl + X, then Ctrl + P",
+      "3. Ctrl + Z, then Ctrl + Y",
+      "4. Alt + F4, then Enter"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Windows File Explorer में डिफ़ॉल्ट Windows कीबोर्ड शॉर्टकट्स का उपयोग करते हुए, किसी चयनित फ़ाइल को कॉपी करने और किसी राइटेबल USB ड्राइव पर खोले गए डेस्टिनेशन फोल्डर में उसकी कॉपी पेस्ट करने के लिए किस शॉर्टकट क्रम का उपयोग किया जाता है?",
+    "options": [
+      "1. Ctrl + C, फिर Ctrl + V",
+      "2. Ctrl + X, फिर Ctrl + P",
+      "3. Ctrl + Z, फिर Ctrl + Y",
+      "4. Alt + F4, फिर Enter"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "On a Windows keyboard operating in standard function-key mode, which function key typically displays Help for the active application or window when Help is available?",
+    "options": [
+      "1. F1",
+      "2. F5",
+      "3. F11",
+      "4. F12"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "स्टैंडर्ड फंक्शन-की मोड में काम करने वाले Windows कीबोर्ड पर, Help उपलब्ध होने पर कौन-सी फंक्शन की सामान्यतः एक्टिव एप्लिकेशन या विंडो की Help दिखाती है?",
+    "options": [
+      "1. F1",
+      "2. F5",
+      "3. F11",
+      "4. F12"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Microsoft Edge on Windows 10, with the default download location unchanged and “Ask where to save each file” turned off, which folder is normally used for downloaded files?",
+    "options": [
+      "1. C:\\Windows",
+      "2. Documents",
+      "3. Downloads",
+      "4. Desktop"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Windows 10 पर Microsoft Edge में, यदि डिफॉल्ट डाउनलोड लोकेशन नहीं बदली गई है और “Ask where to save each file” बंद है, तो डाउनलोड की गई फाइल्स सामान्यतः किस फोल्डर में सेव होती हैं?",
+    "options": [
+      "1. C:\\Windows",
+      "2. Documents",
+      "3. Downloads",
+      "4. Desktop"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "What does 'Duplex Printing' mean in the printer properties dialogue box?",
+    "options": [
+      "1. Printing in black and white",
+      "2. Printing on both sides of the paper",
+      "3. Printing two copies at once",
+      "4. Printing twice as fast"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "प्रिंटर प्रॉपर्टीज़ डायलॉग बॉक्स में 'डुप्लेक्स प्रिंटिंग (Duplex Printing)' का क्या अर्थ है?",
+    "options": [
+      "1. ब्लैक एंड व्हाइट में प्रिंट करना",
+      "2. पेपर के दोनों ओर प्रिंट करना",
+      "3. एक साथ दो कॉपी प्रिंट करना",
+      "4. दोगुनी गति से प्रिंट करना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Windows 10 File Explorer, which option under the right-click Send to menu creates a ZIP archive using built-in Windows functionality?",
+    "options": [
+      "1. Desktop (create shortcut)",
+      "2. Compressed (zipped) folder",
+      "3. Mail recipient",
+      "4. Documents"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 File Explorer में, राइट-क्लिक Send to मेनू का कौन-सा विकल्प बिल्ट-इन Windows सुविधा का उपयोग करके ZIP आर्काइव बनाता है?",
+    "options": [
+      "1. Desktop (create shortcut)",
+      "2. Compressed (zipped) folder",
+      "3. Mail recipient",
+      "4. Documents"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "During startup, the message“Non-system disk or disk error” most directly indicates which category of failure? Options :",
+    "options": [
+      "1. The boot process could not find usable operating-system boot information on the device selected in the boot sequence.",
+      "2. The monitor is not receiving electrical power.",
+      "3. The operating system could not load a keyboard driver.",
+      "4. A connected printer has no paper."
+    ],
+    "answer": 0
+  },
+  {
+    "q": "स्टार्टअप के दौरान “Non-system disk or disk error” मैसेज सबसे सीधे किस प्रकार की विफलता को दर्शाता है? Options :",
+    "options": [
+      "1. बूट प्रक्रिया को बूट क्रम में चयनित डिवाइस पर उपयोग योग्य ऑपरेटिंग-सिस्टम बूट जानकारी नहीं मिली।",
+      "2. मॉनिटर को इलेक्ट्रिकल पावर नहीं मिल रही है।",
+      "3. ऑपरेटिंग सिस्टम कीबोर्ड ड्राइवर लोड नहीं कर पाया।",
+      "4. कनेक्टेड प्रिंटर में पेपर नहीं है।"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Windows, what is the principal difference between signing out of the current local user session and restarting the computer?",
+    "options": [
+      "1. Restarting always preserves the current user’s open applications exactly as they are.",
+      "2. Signing out ends the current user’s session while Windows continues running; restarting shuts down and starts Windows again.",
+      "3. Signing out turns off electrical power to the processor.",
+      "4. Restarting connects the computer to a different network automatically."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows में वर्तमान लोकल यूज़र सेशन से साइन आउट (sign out) करने और कंप्यूटर को रीस्टार्ट (restart) करने के बीच मुख्य अंतर क्या है?",
+    "options": [
+      "1. रीस्टार्ट करने पर वर्तमान यूज़र के सभी खुले एप्लिकेशन हमेशा ठीक उसी स्थिति में खुले रहते हैं।",
+      "2. साइन आउट करने पर वर्तमान यूज़र का सेशन समाप्त हो जाता है, लेकिन Windows रनिंग रहता है; रीस्टार्ट करने पर Windows बंद होकर दोबारा शुरू होता है।",
+      "3. साइन आउट करने पर प्रोसेसर की इलेक्ट्रिकल पावर बंद हो जाती है।",
+      "4. रीस्टार्ट करने पर कंप्यूटर अपने-आप किसी दूसरे नेटवर्क से कनेक्ट हो जाता है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "As of October 2026, an organization maintains an existing WSUS deployment on Windows Server 2025. Which core administrative function does WSUS provide?",
+    "options": [
+      "1. Reducing the installed size of Windows on managed computers",
+      "2. Centrally approving and distributing Microsoft product updates to managed computers",
+      "3. Blocking all network communication on managed computers",
+      "4. Replacing Windows on managed computers with another operating system"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "अक्टूबर 2026 तक, कोई संगठन Windows Server 2025 पर पहले से मौजूद WSUS डिप्लॉयमेंट का रखरखाव करता है। WSUS कौन-सा मुख्य एडमिनिस्ट्रेटिव फंक्शन प्रदान करता है?",
+    "options": [
+      "1. मैनेज किए गए कंप्यूटर्स पर इंस्टॉल Windows का साइज़ कम करना",
+      "2. मैनेज किए गए कंप्यूटर्स के लिए Microsoft प्रोडक्ट अपडेट्स को केंद्रीय रूप से अप्रूव और डिस्ट्री ब्यूट करना",
+      "3. मैनेज किए गए कंप्यूटर्स का संपूर्ण नेटवर्क कम्युनिकेशन ब्लॉक करना",
+      "4. मैनेज किए गए कंप्यूटर्स पर Windows को किसी अन्य ऑपरेटिंग सिस्टम से बदलना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Windows 10, with Snap windows enabled, what happens when you drag a normal resizable window by its title bar to the left or right edge of the primary display and release it when the Snap preview appears? Options :",
+    "options": [
+      "1. The window closes.",
+      "2. The window is resized and positioned on that side of the display.",
+      "3. The window is minimized to the taskbar.",
+      "4. The window becomes transparent."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 में Snap windows सेटिंग चालू है। किसी सामान्य रिसाइज़ किए जा सकने वाले विंडो को उसकी टाइटल बार से ड्रैग करके प्राइमरी डिस्प्ले के बाएँ या दाएँ किनारे पर ले जाने और Snap प्रीव्यू दिखाई देने पर छोड़ने से क्या होता है? Options :",
+    "options": [
+      "1. विंडो बंद हो जाती है।",
+      "2. विंडो का साइज़ बदल जाता है और वह डिस्प्ले के उस ओर पोज़िशन हो जाती है।",
+      "3. विंडो टास्कबार पर मिनिमाइज़ हो जाती है।",
+      "4. विंडो ट्रांसपेरेंट हो जाती है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Windows 10, which setting under Settings > Privacy > Camera controls camera access collectively for desktop apps, including installed web browsers?",
+    "options": [
+      "1. Allow apps to access your microphone",
+      "2. Let desktop apps access your camera",
+      "3. Allow access to location on this device",
+      "4. Let apps run in the background"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 में Settings > Privacy > Camera के अंतर्गत कौन-सी सेटिंग इंस्टॉल किए गए वेब ब्राउज़र सहित डेस्कटॉप ऐप्स के कैमरा एक्सेस को सामूहिक रूप से नियंत्रित करती है?",
+    "options": [
+      "1. ऐप्स को अपने माइक्रोफ़ोन तक पहुंचने की अनुमति दें",
+      "2. डेस्कटॉप ऐप्स को अपने कैमरे तक पहुंचने दें",
+      "3. इस डिवाइस पर स्थान तक पहुंच की अनुमति दें",
+      "4. ऐप्स को बैकग्राउंड में चलने दें"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When operating in its normal double-conversion mode rather than bypass or energy-saving mode, which characteristic distinguishes an online double-conversion UPS from a standby UPS?",
+    "options": [
+      "1. It requires an internet connection before it can provide backup power.",
+      "2. Its inverter continuously supplies the load through an AC-to-DC-to-AC power path, so loss of the utility input does not require the load to be transferred from the utility path to a separately started inverter.",
+      "3. It obtains backup energy only from replaceable AA batteries.",
+      "4. It can supply backup power only to computer monitors."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "बायपास या एनर्जी-सेविंग मोड के बजाय अपने सामान्य डबल-कन्वर्जन मोड में काम करते समय, कौन-सी विशेषता ऑनलाइन डबल-कन्वर्जन UPS को स्टैंडबाय UPS से अलग करती है?",
+    "options": [
+      "1. बैकअप पावर देने से पहले इसे इंटरनेट कनेक्शन की आवश्यकता होती है।",
+      "2. इसका इन्वर्टर AC-to-DC-to-AC पावर पाथ के माध्यम से लोड को लगातार सप्लाई देता है। इसलिए यूटिलिटी इनपुट बंद होने पर लोड को यूटिलिटी पाथ से अलग से शुरू किए गए इन्वर्टर पर ट्रां सफर करने की आवश्यकता नहीं होती।",
+      "3. यह बैकअप एनर्जी केवल बदली जा सकने वाली AA बैटरीज से प्राप्त करता है।",
+      "4. यह केवल कंप्यूटर मॉनिटर्स को बैकअप पावर दे सकता है।"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When you want to save an existing Word 2019 document as a new file without overwriting the original, which command should you use?",
+    "options": [
+      "1. Save",
+      "2. Save As",
+      "3. Export",
+      "4. Share"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "जब आप Word 2019 के किसी मौजूदा डॉक्यूमेंट को मूल फ़ाइल ओवरराइट किए बिना एक नई फ़ाइल के रूप में सेव करना चाहते हैं, तो आपको किस कमांड का उपयोग करना चाहिए?",
+    "options": [
+      "1. सेव (Save)",
+      "2. सेव ऐज़ (Save As)",
+      "3. एक्सपोर्ट (Export)",
+      "4. शेयर (Share)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "While typing a report in Microsoft Word 2019, a student notices a red wavy underline beneath a correctly spelt last name. The correct proofing language is selected, and an enabled, writable custom dictionary is available. Which action will prevent Word from flagging the name as a spelling error in future documents? Options :",
+    "options": [
+      "1. Change the text to a different font",
+      "2. Select Ignore All from the shortcut menu",
+      "3. Right-click the name and select Add to Dictionary",
+      "4. Replace the name with a generic placeholder"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Microsoft Word 2019 में रिपोर्ट टाइप करते समय किसी विद्यार्थी को सही वर्तनी वाले एक व्यक्ति के उपनाम के नीचे लाल लहरदार रेखा दिखाई देती है। सही प्रूफिंग भाषा चुनी गई है और एक सक्रिय, लिखने योग्य कस्टम डिक्शनरी उपलब्ध है। भविष्य के डॉक्यूमेंट में Word द्वारा उस नाम को वर्तनी की त्रुटि के रूप में चिह्नित करने से रोकने के लिए किस क्रिया का चयन किया जाना चाहिए?",
+    "options": [
+      "1. टेक्स्ट का font बदलना चाहिए",
+      "2. shortcut menu से Ignore All का चयन करना चाहिए",
+      "3. नाम पर right-click करके Add to Dictionary का चयन करना चाहिए",
+      "4. नाम के स्थान पर सामान्य placeholder लिखना चाहिए"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which font formatting effect in Word 2019 draws a horizontal line directly through the middle of the selected text, often used to indicate deleted or irrelevant information?",
+    "options": [
+      "1. Underline",
+      "2. Subscript",
+      "3. Strikethrough",
+      "4. Highlight"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Word 2019 में कौन-सा फ़ॉन्ट फ़ॉर्मेटिंग इफ़ेक्ट चयनित टेक्स्ट के ठीक बीच से एक क्षैतिज रेखा खींचखीं ता है? इसका उपयोग प्रायः डिलीट की गई या अप्रासंगिक जानकारी दर्शाने के लिए किया जाता है।",
+    "options": [
+      "1. अंडरलाइन (Underline)",
+      "2. सबस्क्रिप्ट (Subscript)",
+      "3. स्ट्राइकथ्रू (Strikethrough)",
+      "4. हाइलाइट (Highlight)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Microsoft Word 2019, three adjacent cells in the same table row are selected. Which command under Table Tools > Layout combines the selected cells into one cell?",
+    "options": [
+      "1. Split Cells",
+      "2. Merge Cells",
+      "3. AutoFit",
+      "4. Split Table"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Microsoft Word 2019 में किसी टेबल की एक ही रो में स्थित तीन निकटवर्ती सेल चुने गए हैं। चुने गए सेल को एक सेल में संयोजित करने के लिए टेबल टूल्स > लेआउट (Table Tools > Layout) के अंतर्गत किस कमांड का चयन किया जाना चाहिए? Options :",
+    "options": [
+      "1. स्प्लिट सेल्स (Split Cells)",
+      "2. मर्ज सेल्स (Merge Cells)",
+      "3. ऑटोफ़िट (AutoFit)",
+      "4. स्प्लिट टेबल (Split Table)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In the Windows desktop version of Microsoft Word 2019, which built-in feature is used to insert a predefined Page X of Y page-number format from the Insert tab?",
+    "options": [
+      "1. Drop Cap",
+      "2. Page Number",
+      "3. Text Box",
+      "4. Bookmark"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Microsoft Word 2019 के Windows डेस्कटॉप संस्करण में Insert टैब से पहले से निर्धारित Page X of Y पेज-नंबर फॉर्मेट डालने के लिए किस बिल्ट-इन फीचर का उपयोग किया जाता है?",
+    "options": [
+      "1. Drop Cap (ड्रॉ प कैप)",
+      "2. Page Number (पेज नंबर)",
+      "3. Text Box (टेक्स्ट बॉक्स)",
+      "4. Bookmark (बुकमार्क)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Microsoft Word 2019, which header and footer setting enables separate header or footer content for odd-numbered and even-numbered pages?",
+    "options": [
+      "1. Different First Page",
+      "2. Mirror Margins",
+      "3. Different Odd & Even Pages",
+      "4. Link to Previous"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Microsoft Word 2019 में कौन-सी हेडर और फुटर सेटिंग विषम संख्या वाले और सम संख्या वाले पेजों के लिए अलग-अलग हेडर या फुटर कंटेंट उपलब्ध कराती है?",
+    "options": [
+      "1. डिफ़रेंट फ़र्स्ट पेज (Different First Page)",
+      "2. मिरर मार्जिन्स (Mirror Margins)",
+      "3. डिफ़रेंट ऑड एंड ईवन पेजेस (Different Odd & Even Pages)",
+      "4. लिंक टू प्रीवियस (Link to Previous)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In a Word 2019 Mail Merge, what is the exact term used for the underlying file (such as an Excel sheet or Access database) that contains the raw names and addresses to be injected?",
+    "options": [
+      "1. Main Document",
+      "2. Data Source",
+      "3. Merge Code",
+      "4. Query File"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Word 2019 के मेल मर्ज (Mail Merge) में उस मूल फ़ाइल (जैसे Excel शीट या Access डेटाबेस) के लिए सटीक शब्द क्या है, जिसमें इंसर्ट किए जाने वाले नाम और पते मूल रूप में मौजूद होते हैं?",
+    "options": [
+      "1. मेन डॉक्यूमेंट (Main Document)",
+      "2. डेटा सोर्स (Data Source)",
+      "3. मर्ज कोड (Merge Code)",
+      "4. क्वेरी फ़ाइल (Query File)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which keyboard shortcut in Word 2019 selects all text, paragraphs and images in the document? Options :",
+    "options": [
+      "1. Ctrl + S",
+      "2. Ctrl + F",
+      "3. Ctrl + A",
+      "4. Ctrl + H"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Word 2019 में कौन-सा कीबोर्ड शॉर्टकट डॉक्यूमेंट के सभी टेक्स्ट, पैराग्राफ़ और इमेज को सेलेक्ट करता है? Options :",
+    "options": [
+      "1. Ctrl + S",
+      "2. Ctrl + F",
+      "3. Ctrl + A",
+      "4. Ctrl + H"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In a new Microsoft Excel 2019 workbook, a user directly types 00123 into a blank cell that has the default General format and then presses Enter. What will the cell display?",
+    "options": [
+      "1. 00123",
+      "2. 123",
+      "3. 0.0123",
+      "4. #NAME?"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Microsoft Excel 2019 की नई वर्कबुक में कोई उपयोगकर्ता डिफ़ॉल्ट General फॉर्मेट वाले एक खाली सेल में कीबोर्ड से सीधे 00123 टाइप करता है और फिर Enter दबाता है। सेल में क्या प्रदर्शित होगा?",
+    "options": [
+      "1. 00123",
+      "2. 123",
+      "3. 0.0123",
+      "4. #NAME?"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which Excel formula returns the largest sales value recorded in cells B1:B500?",
+    "options": [
+      "1. =MIN(B1:B500)",
+      "2. =AVERAGE(B1:B500)",
+      "3. =MAX(B1:B500)",
+      "4. =SUM(B1:B500)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "सेल B1:B500 में दर्ज सबसे बड़ा sales value कौन-सा Excel फॉर्मूला लौटाता है?",
+    "options": [
+      "1. =MIN(B1:B500)",
+      "2. =AVERAGE(B1:B500)",
+      "3. =MAX(B1:B500)",
+      "4. =SUM(B1:B500)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which type of cell reference in Excel 2019 uses dollar signs (such as $A$1) to lock both the row and the column in place so that the coordinates do not change when the formula is copied or dragged to another cell? Options :",
+    "options": [
+      "1. Absolute Reference",
+      "2. External Reference",
+      "3. Relative Reference",
+      "4. Mixed Reference"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Excel 2019 में किस प्रकार का सेल रेफ़रेंस डॉलर चिह्न (जैसे $A$1) का उपयोग करके रो (row) और कॉलम दोनों को लॉक कर देता है, ताकि फ़ॉर्मूला को किसी अन्य सेल में कॉपी या ड्रैग करने पर कोऑर्डिनेट्स न बदलें? Options :",
+    "options": [
+      "1. एब्सोल्यूट रेफ़रेंस (Absolute Reference)",
+      "2. एक्सटर्नल रेफ़रेंस (External Reference)",
+      "3. रिलेटिव रेफ़रेंस (Relative Reference)",
+      "4. मिक्स्ड रेफ़रेंस (Mixed Reference)"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Microsoft Excel 2019 for Windows desktop, which tab is hidden in the uncustomized default ribbon and can be enabled to access commands for macros and the Visual Basic Editor?",
+    "options": [
+      "1. Data",
+      "2. Developer",
+      "3. Formulas",
+      "4. Review"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Microsoft Excel 2019 के Windows डेस्कटॉप संस्करण में, बिना कस्टमाइज़ किए गए डिफ़ॉल्ट रिबन में कौन-सा टैब छिपा रहता है और मैक्रो तथा Visual Basic Editor से संबंधित कमांड का उपयोग करने के लिए सक्षम किया जा सकता है? Options :",
+    "options": [
+      "1. डेटा",
+      "2. डेवलपर",
+      "3. फ़ॉर्मूले",
+      "4. रिव्यू"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When you convert a plain range of data into an official Excel Table (using Ctrl + T), which of the following features is applied automatically by default to help manage and read the data?",
+    "options": [
+      "1. A total row is added below the data.",
+      "2. A PivotTable is created on a new sheet.",
+      "3. Filter drop-down buttons are added to the column headers.",
+      "4. The workbook is saved as a template."
+    ],
+    "answer": 2
+  },
+  {
+    "q": "जब आप डेटा की किसी सामान्य रेंज को (Ctrl + T का उपयोग करके) आधिकारिक Excel टेबल में कन्वर्ट करते हैं, तो डेटा को मैनेज करने और रीड करने में सहायता के लिए निम्नलिखित में से कौन-सा फ़ीचर डिफ़ॉल्ट रूप से स्वतः अप्लाई हो जाता है? Options :",
+    "options": [
+      "1. डेटा के नीचे एक टोटल रो जुड़ जाती है।",
+      "2. एक नई शीट पर PivotTable बन जाती है।",
+      "3. कॉलम हेडर में फ़िल्टर ड्रॉ प-डाउन बटन जुड़ जाते हैं।",
+      "4. वर्कबुक टेम्पलेट के रूप में सेव हो जाती है।"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In a standard chart in Microsoft Excel 2019, which chart element identifies the data series represented by each color or pattern?",
+    "options": [
+      "1. Chart Title",
+      "2. Data Label",
+      "3. Legend",
+      "4. Axis Title"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Microsoft Excel 2019 के किसी सामान्य चार्ट में कौन-सा चार्ट एलिमेंट प्रत्येक रंग या पैटर्न द्वारा दर्शाई गई डेटा सीरीज़ की पहचान करता है?",
+    "options": [
+      "1. चार्ट टाइटल (Chart Title)",
+      "2. डेटा लेबल (Data Label)",
+      "3. लेजेंड (Legend)",
+      "4. एक्सिस टाइटल (Axis Title)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Microsoft PowerPoint 2019, five bullet points are entered as separate paragraphs in a single text placeholder. Which combination of animation settings makes each bullet point appear separately when the presenter clicks during the slide show?",
+    "options": [
+      "1. Apply an entrance animation, select Effect Options > By Paragraph, and set Start to On Click.",
+      "2. Apply a slide transition and select Advance Slide > On Mouse Click.",
+      "3. Convert the list to SmartArt and apply a design style.",
+      "4. Apply the Morph transition to the slide."
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Microsoft PowerPoint 2019 में पाँच बुलेट पॉइंट एक ही टेक्स्ट प्लेसहोल्डर में अलग-अलग पैराग्राफ के रूप में दर्ज किए गए हैं। स्लाइड शो के दौरान प्रेज़ेंटर के क्लिक करने पर प्रत्येक बुलेट पॉइंट को अलग-अलग दिखाने के लिए एनिमेशन सेटिंग्स के किस संयोजन का चयन किया जाना चाहिए?",
+    "options": [
+      "1. एंट्रेंस एनिमेशन लागू करें, इफेक्ट ऑप्शंस > बाय पैराग्राफ (Effect Options > By Paragraph) का चयन करें और स्टार्ट (Start) को ऑन क्लिक (On Click) पर सेट करें।",
+      "2. स्लाइड ट्रांज़िशन लागू करें और एडवांस स्लाइड > ऑन माउस क्लिक (Advance Slide > On Mouse Click) का चयन करें।",
+      "3. लिस्ट को स्मार्टआर्ट (SmartArt) में बदलें और एक डिज़ाइन स्टाइल लागू करें।",
+      "4. स्लाइड पर मॉर्फ ट्रांज़िशन (Morph transition) लागू करें।"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Microsoft Excel 2019 for Windows, a worksheet cell is selected and Excel is not in cell-edit mode. Which keyboard shortcut opens the Format Cells dialog box?",
+    "options": [
+      "1. Ctrl + 1",
+      "2. Ctrl + F",
+      "3. Alt + F11",
+      "4. Ctrl + T"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Microsoft Excel 2019 for Windows में एक वर्कशीट सेल का चयन किया गया है और Excel सेल-एडिट मोड में नहीं है। फॉर्मेट सेल्स (Format Cells) डायलॉग बॉक्स खोलने के लिए किस कीबोर्ड शॉर्टकट का चयन कीजिए? Options :",
+    "options": [
+      "1. Ctrl + 1",
+      "2. Ctrl + F",
+      "3. Alt + F11",
+      "4. Ctrl + T"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "As of October 2026, which Google Search query uses the minus exclusion operator to search for smartphone while excluding results containing the term Apple?",
+    "options": [
+      "1. smartphone NOT Apple",
+      "2. smartphone -Apple",
+      "3. smartphone exclude:Apple",
+      "4. smartphone ~Apple"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "अक्टूबर 2026 के अनुसार, smartphone सर्च करने और Apple शब्द वाले परिणामों को बाहर रखने के लिए माइनस एक्सक्लूज़न ऑपरेटर का उपयोग करने वाली Google Search क्वेरी का चयन कीजिए।",
+    "options": [
+      "1. smartphone NOT Apple",
+      "2. smartphone -Apple",
+      "3. smartphone exclude:Apple",
+      "4. smartphone ~Apple"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A company is transferring a 5-terabyte database from its local data centre to AWS over an internet connection. Assume that the destination, storage systems, transfer software and network path can all sustain a higher rate than the local internet uplink. Which listed metric determines the nominal upper bound on the rate at which the data can leave the local network?",
+    "options": [
+      "1. Download Bandwidth",
+      "2. Network latency",
+      "3. Upload Bandwidth",
+      "4. Processor Clock Speed"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "एक कंपनी अपने लोकल डेटा सेंटर से 5-टेराबाइट डेटाबेस को इंटरनेट कनेक्शन के माध्यम से AWS पर ट्रां सफर कर रही है। मान लीजिए कि डेस्टिनेशन, स्टोरेज सिस्टम, ट्रां सफर सॉफ्टवेयर और नेटवर्क पाथ, सभी लोकल इंटरनेट अपलिंक से अधिक ट्रां सफर रेट को संभाल सकते हैं। लोकल नेटवर्क से डेटा बाहर जाने की नॉमिनल अधिकतम दर निर्धारित करने वाले मेट्रिक का चयन कीजिए।",
+    "options": [
+      "1. डाउनलोड बैंडविड्थ (Download Bandwidth)",
+      "2. नेटवर्क लेटेंसी (Network latency)",
+      "3. अपलोड बैंडविड्थ (Upload Bandwidth)",
+      "4. प्रोसेसर क्लॉक स्पीड (Processor Clock Speed)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "When a student saves a project file or a textbook PDF from an online school portal onto their local computer's hard drive, which data transmission process is taking place?",
+    "options": [
+      "1. Uploading",
+      "2. Downloading",
+      "3. Streaming",
+      "4. Mirroring"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "जब कोई विद्यार्थी किसी ऑनलाइन स्कूल पोर्टल से प्रोजेक्ट फ़ाइल या पाठ्यपुस्तक की PDF को अपने लोकल कंप्यूटर की हार्ड ड्राइव पर सेव करता है, तो कौन-सी डेटा ट्रां समिशन प्रक्रिया हो रही होती है?",
+    "options": [
+      "1. अपलोडिंग (Uploading)",
+      "2. डाउनलोडिंग (Downloading)",
+      "3. स्ट्री मिंग (Streaming)",
+      "4. मिररिंग (Mirroring)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which small data item can a website send to a web browser for storage and have the browser return with later requests to the same website, commonly to maintain session state or remember preferences? Options :",
+    "options": [
+      "1. Browsing history",
+      "2. Bookmark",
+      "3. Cache entry",
+      "4. HTTP cookie"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "वेबसाइट किस छोटे data item को web browser के पास स्टोर करने के लिए भेज सकती है, जिसे browser उसी वेबसाइट के बाद के requests के साथ वापस भेजता है और जिसका उपयोग सामान्यतः session state बनाए रखने या preferences याद रखने के लिए किया जाता है?",
+    "options": [
+      "1. ब्राउज़िंग हिस्ट्री (Browsing history)",
+      "2. बुकमार्क (Bookmark)",
+      "3. कैश एंट्री (Cache entry)",
+      "4. HTTP कुकी (HTTP Cookie)"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Which social-engineering attack uses a deceptive email and a misleading link to trick a recipient into disclosing banking information?",
+    "options": [
+      "1. Denial-of-Service (DoS) attack",
+      "2. Phishing",
+      "3. Ransomware",
+      "4. SQL injection"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन-सा social-engineering attack किसी प्राप्तकर्ता को banking information प्रकट करने के लिए धोखा देने हेतु भ्रामक ईमेल और misleading link का उपयोग करता है?",
+    "options": [
+      "1. डिनायल-ऑफ़-सर्विस अटैक (DoS attack)",
+      "2. फ़िशिंग (Phishing)",
+      "3. रैनसमवेयर (Ransomware)",
+      "4. SQL इंजेक्शन (SQL injection)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "During a Microsoft Teams meeting, the meeting organizer divides the participants into five smaller groups for separate temporary discussions. Which Teams feature is being used?",
+    "options": [
+      "1. Meeting lobby",
+      "2. Breakout rooms",
+      "3. Private channels",
+      "4. Virtual backgrounds"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Microsoft Teams मीटिंग के दौरान मीटिंग ऑर्गनाइज़र, प्रतिभागियों को अलग-अलग अस्थायी चर्चाओं के लिए पाँच छोटे समूहों में बाँटता है। उपयोग किए जा रहे Teams फीचर का चयन कीजिए।",
+    "options": [
+      "1. मीटिंग लॉबी",
+      "2. ब्रेकआउट रूम्स",
+      "3. प्राइवेट चैनल्स",
+      "4. वर्चुअल बैकग्राउंड्स"
+    ],
+    "answer": 1
+  }
+],
+  
+
   "13th November 2026 - Shift1": [
   {
     "q": "Which component formed the core processing hardware of the second generation of computers, replacing the vacuum tubes used previously?",
