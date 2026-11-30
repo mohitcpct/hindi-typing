@@ -2086,6 +2086,1050 @@
   }
 ],
 
+"13th November 2026 - Shift2": [
+  {
+    "q": "Which category of computer is primarily designed to handle large-scale data processing and support thousands of users and transactions simultaneously in large organizations?",
+    "options": [
+      "1. Microcomputer",
+      "2. Mainframe",
+      "3. Minicomputer",
+      "4. Supercomputer"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "बड़े संगठनों में बड़े पैमाने पर डेटा प्रोसेसिंग करने और एक ही समय में हज़ारों उपयोगकर्ताओं तथा ट्रां ज़ैक्शनों को सपोर्ट करने के लिए मुख्य रूप से किस श्रेणी के कंप्यूटर को डिज़ाइन किया गया है?",
+    "options": [
+      "1. माइक्रोकंप्यूटर",
+      "2. मेनफ्रेम",
+      "3. मिनीकंप्यूटर",
+      "4. सुपरकंप्यूटर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which hardware interface standard allows for the connection, data communication, and power supply between computers and peripheral devices via a single cable?",
+    "options": [
+      "1. HDMI",
+      "2. VGA",
+      "3. Universal Serial Bus",
+      "4. SATA"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "कौन-सा हार्डवेयर इंटरफेस मानक एक ही केबल के माध्यम से कंप्यूटर और पेरिफेरल डिवाइस के बीच कनेक्शन, डेटा संचार और बिजली आपूर्ति की सुविधा देता है?",
+    "options": [
+      "1. HDMI",
+      "2. VGA",
+      "3. यूनिवर्सल सीरियल बस",
+      "4. SATA"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A system administrator is formatting a new workstation's hard drive using the NTFS file system. Which operating system is primarily associated with NTFS?",
+    "options": [
+      "1. Windows",
+      "2. Linux",
+      "3. macOS",
+      "4. Solaris"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक सिस्टम एडमिनिस्ट्रेटर NTFS फाइल सिस्टम का उपयोग करके नए वर्कस्टेशन की हार्ड ड्रा इव को फॉर्मेट कर रहा है। NTFS मुख्य रूप से किस ऑपरेटिंग सिस्टम से संबंधित है?",
+    "options": [
+      "1. Windows",
+      "2. Linux",
+      "3. macOS",
+      "4. Solaris"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which portable, plug-and-play storage device uses flash memory and connects directly to a computer port without requiring a separate drive bay or reader?",
+    "options": [
+      "1. Floppy Disk",
+      "2. Optical Disk",
+      "3. USB Pen Drive",
+      "4. Magnetic Tape"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "कौन-सा पोर्टेबल, प्लग-एंड-प्ले स्टोरेज डिवाइस फ्लैश मेमोरी का उपयोग करता है और अलग ड्राइव बे या रीडर की आवश्यकता के बिना सीधे कंप्यूटर पोर्ट से जुड़ता है?",
+    "options": [
+      "1. फ्लॉपी डिस्क",
+      "2. ऑप्टिकल डिस्क",
+      "3. USB पेन ड्राइव",
+      "4. मैग्नेटिक टेप"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which handheld input device detects two-dimensional motion relative to a flat surface, translating it into the corresponding movement of a graphical pointer on a display?",
+    "options": [
+      "1. Keyboard",
+      "2. Scanner",
+      "3. Microphone",
+      "4. Mouse"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "कौन-सा हैंडहेल्ड इनपुट डिवाइस, समतल सतह के सापेक्ष द्वि-आयामी गति का पता लगाकर उसे डिस्प्ले पर ग्राफिकल पॉइंटर की संगत गति में बदल देता है?",
+    "options": [
+      "1. कीबोर्ड",
+      "2. स्कैनर",
+      "3. माइक्रोफोन",
+      "4. माउस"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "A company purchases a commercial license for an accounting software that strictly prohibits modifying or distributing its underlying source code. What type of software is this?",
+    "options": [
+      "1. Proprietary Software",
+      "2. Open Source Software",
+      "3. Public Domain Software",
+      "4. Freeware Software"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "एक कंपनी अकाउंटिंग सॉफ्टवेयर का व्यावसायिक लाइसेंस खरीदती है, जो इसके अंतर्निहित सोर्स कोड को संशोधित या वितरित करने पर सख्त रोक लगाता है। यह किस प्रकार का सॉफ्टवेयर है?",
+    "options": [
+      "1. प्रोप्राइटरी सॉफ्टवेयर",
+      "2. ओपन सोर्स सॉफ्टवेयर",
+      "3. पब्लिक डोमेन सॉफ्टवेयर",
+      "4. फ्रीवेयर सॉफ्टवेयर"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In the standard IEC binary data storage system, which measurement unit is strictly equivalent to exactly 1,024 Mebibytes (MiB)?",
+    "options": [
+      "1. Tebibyte (TiB)",
+      "2. Kibibyte (KiB)",
+      "3. Gibibyte (GiB)",
+      "4. Pebibyte (PiB)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "मानक IEC बाइनरी डेटा स्टोरेज सिस्टम में, कौन सी माप इकाई (measurement unit) ठीक 1,024 मेबिबाइट (Mebibytes - MiB) के बराबर है?",
+    "options": [
+      "1. टेबिबाइट (Tebibyte - TiB)",
+      "2. किबिबाइट (Kibibyte - KiB)",
+      "3. गिबिबाइट (Gibibyte - GiB)",
+      "4. पेबिबाइट (Pebibyte - PiB)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which language processor is designed to translate and execute high-level source code directly during runtime, avoiding the need to pre-compile the entire program into a native machine-code executable beforehand? Options :",
+    "options": [
+      "1. Compiler",
+      "2. Interpreter",
+      "3. Assembler",
+      "4. Linker"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन सा लैंग्वेज प्रोसेसर रनटाइम के दौरान हाई-लेवल सोर्स कोड का सीधे अनुवाद और निष्पादन (execute) करने के लिए डिज़ाइन किया गया है, जिससे पूरे प्रोग्राम को पहले से नेटिव मशीन-कोड निष्पादन योग्य (executable) फ़ाइल में संकलित (pre compile) करने की आवश्यकता से बचा जा सके?",
+    "options": [
+      "1. कंपाइलर",
+      "2. इंटरप्रेटर",
+      "3. असेंबलर",
+      "4. लिंकर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which secondary storage drive completely lacks moving mechanical parts and instead utilizes integrated circuit assemblies as persistent memory to store data?",
+    "options": [
+      "1. Hard Disk Drive",
+      "2. Floppy Disk",
+      "3. SSD",
+      "4. CD-ROM"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "किस सेकेंडरी स्टोरेज ड्राइव में कोई गतिशील यांत्रिक भाग नहीं होता और इसके स्‍थान पर डेटा संग्रहीत करने के लिए स्थायी मेमोरी के रूप में इंटीग्रेटेड सर्किट असेंबली का उपयोग किया जाता है?",
+    "options": [
+      "1. हार्ड डिस्क ड्राइव",
+      "2. फ्लॉपी डिस्क",
+      "3. SSD",
+      "4. CD-ROM"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A clerk needs to rapidly digitize physical, printed text documents into editable text files. Which specific recognition technology must the scanning software utilize to achieve this?",
+    "options": [
+      "1. Magnetic Ink Character Recognition",
+      "2. Barcode Reader",
+      "3. Biometric Sensor",
+      "4. Optical Character Recognition"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "एक क्लर्क को भौतिक, मुद्रित टेक्स्ट दस्तावेजों को तेजी से संपादन योग्य टेक्स्ट फाइलों में डिजिटाइज़ करना है। इसके लिए स्कैनिंग सॉफ्टवेयर को किस विशिष्ट रिकग्निशन तकनीक का उपयोग करना चाहिए?",
+    "options": [
+      "1. मैग्नेटिक इंक कैरेक्टर रिकग्निशन",
+      "2. बारकोड रीडर",
+      "3. बायोमेट्रिक सेंसर",
+      "4. ऑप्टिकल कैरेक्टर रिकग्निशन"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Which internal expansion board typically contains a Digital-to-Analog Converter (DAC) to convert digital audio data into analog electrical signals for output through speakers or headphones?",
+    "options": [
+      "1. Capture Card",
+      "2. Sound Card",
+      "3. Network Card",
+      "4. Video Card"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "कौन-से आंतरिक एक्सपैंशन बोर्ड में सामान्यतः डिजिटल ऑडियो डेटा को स्पीकर या हेडफोन के माध्यम से आउटपुट हेतु एनालॉग विद्यु त संकेतों में बदलने के लिए डिजिटल-टू-एनालॉग कन्वर्टर (DAC) होता है?",
+    "options": [
+      "1. कैप्चर कार्ड",
+      "2. साउंड कार्ड",
+      "3. नेटवर्क कार्ड",
+      "4. वीडियो कार्ड"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Within the CPU's internal architecture, which extremely fast, dedicated storage locations hold the immediate operands and intermediate results that the Arithmetic Logic Unit is currently processing? Options :",
+    "options": [
+      "1. Registers",
+      "2. Main Memory",
+      "3. Cache Memory",
+      "4. Virtual Memory"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "CPU की आंतरिक संरचना में कौन-से अत्यंत तेज, समर्पित स्टोरेज स्थान, तत्काल ऑपरेंड और उन मध्यवर्ती परिणामों को रखते हैं, जिन्हें अरिथमेटिक लॉजिक यूनिट वर्तमान में प्रोसेस कर रही होती है?",
+    "options": [
+      "1. रजिस्टर",
+      "2. मेन मेमोरी",
+      "3. कैश मेमोरी",
+      "4. वर्चुअल मेमोरी"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which specific class of software is stored persistently within a hardware device's non-volatile memory (such as ROM or flash memory) to provide low-level, essential control over its specific electronic or mechanical functions? Options :",
+    "options": [
+      "1. Utility Software",
+      "2. Application Software",
+      "3. Operating System",
+      "4. Firmware"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "किस विशिष्ट वर्ग के सॉफ़्टवेयर को हार्डवेयर डिवाइस के विशिष्ट इलेक्ट्रॉ निक या यांत्रिक (mechanical) कार्यों पर निम्न-स्तरीय (low-level) और आवश्यक नियंत्रण प्रदान करने के लिए, उसकी नॉन-वोलेटाइल मेमोरी (जैसे ROM या फ्लैश मेमोरी) में निरंतर (persistently) रूप से संग्रहीत किया जाता है?",
+    "options": [
+      "1. यूटिलिटी सॉफ्टवेयर",
+      "2. एप्लिकेशन सॉफ्टवेयर",
+      "3. ऑपरेटिंग सिस्टम",
+      "4. फ़र्मवेयर"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Which specific type of output device traditionally utilized an automated mechanical pen to draw continuous, high precision vector graphics and architectural blueprints on large-format paper?",
+    "options": [
+      "1. Laser Printer",
+      "2. Pen Plotter",
+      "3. Inkjet Printer",
+      "4. Dot Matrix Printer"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "पारंपरिक रूप से, किस विशिष्ट प्रकार के आउटपुट डिवाइस ने बड़े-प्रारूप वाले कागज़ पर निरंतर, उच्च-परिशुद्धता (high precision) वाले वेक्टर ग्राफिक्स और वास्तुशिल्प ब्लूप्रिंट (architectural blueprints) खींचखीं ने के लिए एक स्वचालित मैकेनिकल पेन का उपयोग किया था?",
+    "options": [
+      "1. लेजर प्रिंटर",
+      "2. पेन प्लॉटर",
+      "3. इंकजेट प्रिंटर",
+      "4. डॉट मैट्रिक्स प्रिंटर"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In the standard IEC binary data storage system, which measurement unit is strictly equivalent to exactly 1,024 Gibibytes (GiB)?",
+    "options": [
+      "1. Pebibyte (PiB)",
+      "2. Mebibyte (MiB)",
+      "3. Tebibyte (TiB)",
+      "4. Exbibyte (EiB)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "मानक IEC बाइनरी डेटा स्टोरेज सिस्टम में, कौन सी माप इकाई ठीक 1,024 गिबिबाइट (Gibibytes - GiB) के बराबर है? Options :",
+    "options": [
+      "1. पेबिबाइट (Pebibyte - PiB)",
+      "2. मेबिबाइट (Mebibyte - MiB)",
+      "3. टेबिबाइट (Tebibyte - TiB)",
+      "4. एक्स्बिबाइट (Exbibyte - EiB)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which fundamental firmware runs first to test hardware when a PC is powered on?",
+    "options": [
+      "1. Operating System",
+      "2. Web Browser",
+      "3. BIOS/UEFI",
+      "4. Antivirus"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "PC चालू होने पर हार्डवेयर की जाँच करने के लिए कौन-सा मूल फर्मवेयर सबसे पहले रन करता है? Options :",
+    "options": [
+      "1. ऑपरेटिंग सिस्टम",
+      "2. वेब ब्राउज़र",
+      "3. BIOS/UEFI",
+      "4. एंटीवायरस"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which shortcut instantly locks the Windows session to prevent unauthorized access while the user is away? Options :",
+    "options": [
+      "1. Windows Key + L",
+      "2. Ctrl + P",
+      "3. Alt + F4",
+      "4. Ctrl + Shift + Esc"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "उपयोगकर्ता के दूर रहने पर अनधिकृत पहुँच रोकने के लिए कौन-सा शॉर्टकट, विंडोज (Windows) सेशन को तुरंत लॉक करता है?",
+    "options": [
+      "1. Windows Key + L",
+      "2. Ctrl + P",
+      "3. Alt + F4",
+      "4. Ctrl + Shift + Esc"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which Windows service is responsible for downloading and installing security updates and other updates for the operating system?",
+    "options": [
+      "1. Windows Update",
+      "2. Disk Cleanup",
+      "3. Device Manager",
+      "4. Task Scheduler"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "ऑपरेटिंग सिस्टम के लिए सुरक्षा अपडेट और अन्य अपडेट डाउनलोड तथा इंस्टॉल करने के लिए कौन-सी Windows सर्विस उत्‍तरदायी है?",
+    "options": [
+      "1. Windows Update",
+      "2. Disk Cleanup",
+      "3. Device Manager",
+      "4. Task Scheduler"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Which button on a window's title bar hides the application into the taskbar without closing it? Options :",
+    "options": [
+      "1. Maximize",
+      "2. Minimize",
+      "3. Close",
+      "4. Restore Down"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "विंडो के टाइटल बार पर कौन-सा बटन एप्लिकेशन को बंद किए बिना इसे टास्कबार में छिपा देता है? Options :",
+    "options": [
+      "1. Maximize",
+      "2. Minimize",
+      "3. Close",
+      "4. Restore Down"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "When connecting a modern USB webcam, which feature enables Windows to detect the device and automatically configure it, provided a compatible driver is available?",
+    "options": [
+      "1. Disk Defragmenter",
+      "2. Plug and Play (PnP)",
+      "3. BitLocker",
+      "4. Remote Desktop"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक आधुनिक USB वेबकैम को कनेक्ट करते समय, कौन सी सुविधा Windows को डिवाइस का पता लगाने और संगत ड्रा इवर (compatible driver) उपलब्ध होने पर उसे स्वचालित रूप से कॉन्फ़िगर करने में सक्षम बनाती है? Options :",
+    "options": [
+      "1. Disk Defragmenter",
+      "2. Plug and Play (PnP)",
+      "3. BitLocker",
+      "4. Remote Desktop"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What does a UPS (Uninterruptible Power Supply) primarily provide during a power outage? Options :",
+    "options": [
+      "1. A permanent internet connection",
+      "2. A temporary battery backup to save work",
+      "3. Cooling for the CPU",
+      "4. A backup of the hard drive"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "बिजली जाने के दौरान UPS (अनइंटरप्टिबल पावर सप्लाई) मुख्य रूप से क्या प्रदान करता है?",
+    "options": [
+      "1. स्थायी इंटरनेट कनेक्शन",
+      "2. काम सेव करने के लिए अस्थायी बैटरी बैकअप",
+      "3. CPU के लिए कूलिंग",
+      "4. हार्ड ड्रा इव का बैकअप"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Assuming other users only have standard user accounts and appropriate NTFS permissions are applied, which basic practice is most effective at reducing casual access to your personal files on a shared Windows PC?",
+    "options": [
+      "1. Creating separate password-protected user accounts",
+      "2. Hiding the files on the desktop",
+      "3. Changing the file extensions",
+      "4. Putting the files in the Recycle Bin"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "यह मानते हुए कि अन्य उपयोगकर्ताओं के पास केवल मानक उपयोगकर्ता खाते (standard user accounts) हैं और उचित NTFS अनुमतियां लागू हैं, साझा Windows PC पर आपकी व्यक्तिगत फ़ाइलों तक आकस्मिक पहुँच (casual access) को कम करने के लिए कौन सा बुनियादी अभ्यास सबसे प्रभावी है?",
+    "options": [
+      "1. अलग-अलग पासवर्ड-सुरक्षित यूजर अकाउंट बनाना",
+      "2. डेस्कटॉप पर फाइलें छिपाना",
+      "3. फाइल एक्सटेंशन बदलना",
+      "4. फाइलों को Recycle Bin में डालना"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Why do enterprise systems often enforce a 'password history' policy during mandatory password changes? Options :",
+    "options": [
+      "1. To require longer passwords",
+      "2. To prevent users from reusing their previous passwords",
+      "3. To store passwords without encryption",
+      "4. To automatically reset expired accounts"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "अनिवार्य पासवर्ड परिवर्तन के दौरान एंटरप्राइज सिस्टम प्राय: 'पासवर्ड हिस्‍ट्री ' नीति क्यों लागू करते हैं? Options :",
+    "options": [
+      "1. लंबे पासवर्ड की आवश्यकता के लिए",
+      "2. उपयोगकर्ताओं को अपने पिछले पासवर्ड दोबारा उपयोग करने से रोकने के लिए",
+      "3. पासवर्ड को बिना एन्क्रिप्शन के संग्रहीत करने के लिए",
+      "4. समाप्त हो चुके अकाउंट को स्वचालित रूप से रीसेट करने के लिए"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Assuming no intentional modifications were made by the user and no IT administrative policies were applied, which of the following is a possible warning sign of adware or spyware that warrants further malware investigation? Options :",
+    "options": [
+      "1. The system clock synchronizes and updates correctly",
+      "2. The web browser's default homepage and search engine change without user consent",
+      "3. The mouse cursor clicks accurately on selected icons",
+      "4. The local printer intermittently outputs blank pages"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "यह मानते हुए कि उपयोगकर्ता द्वारा कोई जानबूझकर संशोधन (modifications) नहीं किया गया था और कोई IT प्रशासनिक नीतियां (administrative policies) लागू नहीं की गई थीं, थीं निम्नलिखित में से कौन सा एडवेयर (adware) या स्पाईवेयर (spyware) का एक संभावित चेतावनी संकेत है जिसके लिए आगे मैलवेयर जाँच की आवश्यकता है?",
+    "options": [
+      "1. सिस्टम क्लॉक सही ढंग से सिंक्रनाइज़ और अपडेट होती है",
+      "2. उपयोगकर्ता की सहमति के बिना वेब ब्राउज़र का डिफ़ॉल्ट होमपेज और सर्च इंजन बदल जाता है",
+      "3. माउस कर्सर चयनित आइकन पर सटीक रूप से क्लिक करता है",
+      "4. स्थानीय प्रिंटर रुक-रुक कर खाली पन्ने निकालता है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If you accidentally delete a paragraph in a Word document, which keyboard shortcut acts as the Undo function? Options :",
+    "options": [
+      "1. Ctrl + Z",
+      "2. Ctrl + X",
+      "3. Ctrl + Y",
+      "4. Ctrl + P"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "यदि आप Word दस्तावेज में गलती से कोई पैराग्राफ डिलीट कर देते हैं, तो कौन-सा कीबोर्ड शॉर्टकट Undo फंक्शन का काम करता है?",
+    "options": [
+      "1. Ctrl + Z",
+      "2. Ctrl + X",
+      "3. Ctrl + Y",
+      "4. Ctrl + P"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "When submitting a multi-file portfolio via a web form that only accepts a single file attachment, what is the best approach, assuming the form accepts ZIP archives and the combined file is within the allowed size limit? Options :",
+    "options": [
+      "1. Email the files separately",
+      "2. Compress the files into a single ZIP archive",
+      "3. Rename all files to the same name",
+      "4. Upload only the largest file"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "एक वेब फ़ॉर्म के माध्यम से मल्टी-फ़ाइल पोर्टफोलियो सबमिट करते समय, जो केवल एक ही फ़ाइल अटैचमेंट स्वीकार करता है, सबसे अच्छा तरीका क्या है (यह मानते हुए कि फ़ॉर्म ZIP आर्काइव स्वीकार करता है और संयुक्त फ़ाइल अनुमत आकार सीमा के भीतर है)?",
+    "options": [
+      "1. फाइलों को अलग-अलग ईमेल करना",
+      "2. फाइलों को एकल ZIP आर्काइव में कंप्रेस करना",
+      "3. सभी फाइलों का नाम एक जैसा रखना",
+      "4. केवल सबसे बड़ी फाइल अपलोड करना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which image format is most appropriate for a high-quality website logo that needs a transparent background and must remain sharp when resized?",
+    "options": [
+      "1. JPEG",
+      "2. BMP",
+      "3. SVG",
+      "4. GIF"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "उच्च-गुणवत्ता वाले वेबसाइट लोगो के लिए कौन-सा इमेज फॉर्मेट सबसे उपयुक्त है, जिसके लिए पारदर्शी बैकग्राउंड की आवश्‍यकता हो और साइज़ बदलने पर भी वह शार्प रहे?",
+    "options": [
+      "1. JPEG",
+      "2. BMP",
+      "3. SVG",
+      "4. GIF"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Among the listed options, which plain-text format is commonly used to transfer structured tabular data between different database systems?",
+    "options": [
+      "1. CSV",
+      "2. DOCX",
+      "3. PDF",
+      "4. PPTX"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "सूचीबद्ध विकल्पों में से, विभिन्न डेटाबेस सिस्टम के बीच संरचित सारणीबद्ध डेटा (structured tabular data) को स्थानांतरित करने के लिए आमतौर पर (commonly) किस प्लेन-टेक्स्ट फ़ॉर्मेट का उपयोग किया जाता है?",
+    "options": [
+      "1. CSV",
+      "2. DOCX",
+      "3. PDF",
+      "4. PPTX"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "In Windows 10, how does the 'Fast Startup' feature modify the traditional shutdown process? Options :",
+    "options": [
+      "1. It logs off the user and puts the PC to sleep",
+      "2. It saves the kernel session to disk before powering off to boot faster next time",
+      "3. It restarts the computer directly into the BIOS",
+      "4. It prevents the CPU fan from turning off"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Windows 10 में 'Fast Startup' सुविधा पारंपरिक शटडाउन प्रक्रिया को कैसे बदलती है?",
+    "options": [
+      "1. यह उपयोगकर्ता को लॉग ऑफ करके PC को स्लीप मोड में डालती है",
+      "2. यह बिजली बंद करने से पहले कर्नेल सेशन को डिस्क पर सेव करती है, ताकि अगली बार तेजी से बूट हो",
+      "3. यह कंप्यूटर को सीधे BIOS में रीस्टार्ट करती है",
+      "4. यह CPU फैन को बंद होने से रोकती है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Assuming a Windows computer is configured for automatic IPv4 assignment, what does it usually signify if it is assigned an IP address starting with '169.254.x.x'?",
+    "options": [
+      "1. The computer is connected to the internet",
+      "2. The computer failed to obtain a lease from a DHCP server (APIPA)",
+      "3. The router is functioning perfectly",
+      "4. The network is using IPv6"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "यह मानते हुए कि एक Windows कंप्यूटर स्वचालित IPv4 असाइनमेंट के लिए कॉन्फ़िगर किया गया है, यदि उसे '169.254.x.x' से शुरू होने वाला IP पता असाइन किया जाता है, तो यह आमतौर पर क्या दर्शाता है?",
+    "options": [
+      "1. कंप्यूटर इंटरनेट से जुड़ा है",
+      "2. कंप्यूटर DHCP सर्वर (APIPA) से लीज़ (lease) प्राप्त करने में विफल रहा",
+      "3. राउटर पूरी तरह से काम कर रहा है",
+      "4. नेटवर्क IPv6 का उपयोग कर रहा है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In MS Word 2019, if you need to create a professional resume quickly with pre-designed formatting, which built-in feature should you use?",
+    "options": [
+      "1. Blank document",
+      "2. Templates",
+      "3. Rich Text Format",
+      "4. Web Layout View"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "MS Word 2019 में, यदि आपको पहले से डिज़ाइन की गई फॉर्मेटिंग के साथ जल्दी से पेशेवर रिज्यूमे बनाना हो, तो किस अंतर्निहित सुविधा का उपयोग करना चाहिए?",
+    "options": [
+      "1. Blank document",
+      "2. Templates",
+      "3. Rich Text Format",
+      "4. Web Layout View"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Word 2019, a specialized technical term is repeatedly marked as a spelling error. Which option should you use to add this word to Word's dictionary so that it is not flagged as a spelling error in future documents? Options :",
+    "options": [
+      "1. Ignore All",
+      "2. Add to Dictionary",
+      "3. AutoCorrect",
+      "4. Change All"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Word 2019 में किसी विशेष तकनीकी शब्द को बार-बार वर्तनी त्रुटि के रूप में चिह्नित किया जाता है। इस शब्द को वर्ड डिक्शनरी में जोड़ने के लिए किस विकल्प का उपयोग करना चाहिए, ताकि भविष्य के दस्तावेजों में इसे वर्तनी त्रुटि न माना जाए? Options :",
+    "options": [
+      "1. Ignore All",
+      "2. Add to Dictionary",
+      "3. AutoCorrect",
+      "4. Change All"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which setting in Word 2019 controls the amount of vertical white space specifically between lines of text within the same paragraph?",
+    "options": [
+      "1. Paragraph Indentation",
+      "2. Line Spacing",
+      "3. Character Spacing",
+      "4. Page Margins"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Word 2019 में कौन-सी सेटिंग एक ही पैराग्राफ में टेक्स्ट की पंक्तियों के बीच ऊर्ध्वाधर खाली स्थान की मात्रा नियंत्रित करती है? Options :",
+    "options": [
+      "1. Paragraph Indentation",
+      "2. Line Spacing",
+      "3. Character Spacing",
+      "4. Page Margins"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "After inserting a table in Word 2019, which layout command automatically adjusts the column widths to exactly match the length of the longest text in each column?",
+    "options": [
+      "1. Distribute Columns Evenly",
+      "2. AutoFit Window",
+      "3. AutoFit Contents",
+      "4. Fixed Column Width"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Word 2019 में टेबल इंसर्ट करने के बाद कौन-सा लेआउट कमांड, प्रत्येक कॉलम की चौड़ाई को उसमें मौजूद सबसे लंबे टेक्स्ट की लंबाई के अनुसार स्वचालित रूप से समायोजित करता है?",
+    "options": [
+      "1. Distribute Columns Evenly",
+      "2. AutoFit Window",
+      "3. AutoFit Contents",
+      "4. Fixed Column Width"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which keyboard shortcut in Microsoft Word is strictly used to immediately force the text that follows the cursor to start on a completely new page?",
+    "options": [
+      "1. Ctrl + Enter",
+      "2. Shift + Enter",
+      "3. Alt + Enter",
+      "4. Ctrl + Spacebar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Microsoft Word में कर्सर के बाद आने वाले टेक्स्ट को तुरंत बिल्कुल नए पेज से शुरू करने के लिए विशेष रूप से कौन-सा कीबोर्ड शॉर्टकट उपयोग किया जाता है?",
+    "options": [
+      "1. Ctrl + Enter",
+      "2. Shift + Enter",
+      "3. Alt + Enter",
+      "4. Ctrl + Spacebar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "You are organizing a corporate event and need to print 200 sticky address tags from an Excel guest list. Which Word 2019 Mail Merge document type is built specifically for this scenario?",
+    "options": [
+      "1. Letters",
+      "2. Labels",
+      "3. Directory",
+      "4. Envelopes"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "आप एक कॉरपोरेट कार्यक्रम आयोजित कर रहे हैं और आपको Excel अतिथि सूची से 200 चिपकने वाले पता टैग प्रिंट करने हैं। Word 2019 का कौन-सा Mail Merge दस्तावेज प्रकार इस स्थिति के लिए विशेष रूप से बनाया गया है? Options :",
+    "options": [
+      "1. Letters",
+      "2. Labels",
+      "3. Directory",
+      "4. Envelopes"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In Excel 2019, how does the Accounting Number Format differ visually from the standard Currency Format when applied to a column of figures?",
+    "options": [
+      "1. It removes all decimal places",
+      "2. It aligns the currency symbols to the left edge of the cell",
+      "3. It turns negative numbers strictly red",
+      "4. It replaces zeros with the word NULL"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में, जब Accounting Number Format को आंकड़ों के कॉलम पर लागू किया जाता है तो यह दिखने में मानक Currency Format से कैसे अलग होता है?",
+    "options": [
+      "1. यह सभी दशमलव स्थान हटा देता है",
+      "2. यह मुद्रा चिह्नों को सेल के बाएँ किनारे पर संरेखित करता है",
+      "3. यह ऋणात्मक संख्याओं को पूरी तरह से लाल कर देता है",
+      "4. यह शून्य को NULL शब्द से बदल देता है"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which Excel 2019 function should you use to find out exactly how many cells in the range A1:A50 contain a numeric value greater than 100?",
+    "options": [
+      "1. =COUNT(A1:A50, \">100\")",
+      "2. =SUMIF(A1:A50, \">100\")",
+      "3. =COUNTIF(A1:A50, \">100\")",
+      "4. =MAX(A1:A50, 100)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "श्रेणी A1:A50 में ठीक कितनी सेलों (cells) लों में 100 से अधिक संख्यात्मक मान है, यह पता लगाने के लिए आपको किस Excel 2019 फ़ंक्शन का उपयोग करना चाहिए?",
+    "options": [
+      "1. =COUNT(A1:A50, \">100\")",
+      "2. =SUMIF(A1:A50, \">100\")",
+      "3. =COUNTIF(A1:A50, \">100\")",
+      "4. =MAX(A1:A50, 100)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Excel 2019, if the formula =$A$1*B1 is typed in cell C1 and then dragged horizontally across the row to cell D1, what will the resulting formula in D1 be?",
+    "options": [
+      "1. =$B$1*C1",
+      "2. =$A$1*C1",
+      "3. =$A$2*C1",
+      "4. =A1*C1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में, यदि सेल C1 में =$A$1*B1 फ़ॉर्मूला टाइप किया जाए और फिर उसे पंक्ति में दाईं ओर खींचकर खीं सेल D1 तक ले जाया जाए, तो D1 में क्या फ़ॉर्मूला बनेगा?",
+    "options": [
+      "1. =$B$1*C1",
+      "2. =$A$1*C1",
+      "3. =$A$2*C1",
+      "4. =A1*C1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "After recording a custom macro in a new Excel 2019 workbook, which of the listed standard macro-enabled file extensions should you choose when saving to ensure the macro code is preserved?",
+    "options": [
+      "1. .xlsx",
+      "2. .csv",
+      "3. .xlsm",
+      "4. .xltx"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "एक नई Excel 2019 वर्कबुक में कस्टम मैक्रो रिकॉर्ड करने के बाद, यह सुनिश्चित करने के लिए कि मैक्रो कोड सुरक्षित रहे, सहेजते (save करते) समय आपको सूचीबद्ध मानक मैक्रो-सक्षम फ़ाइल एक्सटेंशन (macro-enabled file extensions) में से किसे चुनना चाहिए?",
+    "options": [
+      "1. .xlsx",
+      "2. .csv",
+      "3. .xlsm",
+      "4. .xltx"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "When managing an official Excel Table (created via Insert > Table), which built-in feature allows you to instantly display a dropdown at the bottom of a column to calculate its sum or average?",
+    "options": [
+      "1. Subtotal Tool",
+      "2. Pivot Table",
+      "3. Total Row",
+      "4. Data Consolidation"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "किसी आधिकारिक एक्सेल टेबल (जिसे 'इन्सर्ट > टेबल' के ज़रिए बनाया गया हो) को मैनेज करते समय, कौन-सा इन-बिल्ट फ़ीचर आपको किसी कॉलम के नीचे तुरंत एक ड्रॉ पडाउन दिखाने की सुविधा देता है, ताकि आप उसका योग (sum) या औसत (average) निकाल सकें?",
+    "options": [
+      "1. सबटोटल टूल",
+      "2. पिवट टेबल",
+      "3. टोटल रो",
+      "4. डेटा कंसोलिडेशन"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In Excel 2019, if you wish to display a tiny trend graph within a single cell alongside each row of data, which feature should you use?",
+    "options": [
+      "1. Scatter Chart",
+      "2. Sparklines",
+      "3. Data Bars",
+      "4. Icon Sets"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में, यदि डेटा की प्रत्येक पंक्ति के साथ एक ही सेल में छोटा ट्रेंड ग्राफ दिखाना हो, तो किस फीचर का उपयोग करना चाहिए?",
+    "options": [
+      "1. Scatter Chart",
+      "2. Sparklines",
+      "3. Data Bars",
+      "4. Icon Sets"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In PowerPoint 2019, to insert a company logo so that it automatically appears in the same position on slides using the same master, where should you place the image?",
+    "options": [
+      "1. On the first slide",
+      "2. In the Slide Transition",
+      "3. On the Slide Master",
+      "4. In the Handout Master"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "पावरपॉइंट 2019 में, कंपनी का लोगो इस तरह जोड़ने के लिए कि वह एक ही मास्टर का उपयोग करने वाली सभी स्लाइडों पर अपने आप एक ही जगह पर दिखाई दे, आपको उस इमेज को कहाँ रखना चाहिए?",
+    "options": [
+      "1. पहली स्लाइड पर",
+      "2. स्लाइड ट्रांज़िशन में",
+      "3. स्लाइड मास्टर पर",
+      "4. हैंडआउट मास्टर में"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which specific keyboard combination in Excel 2019 instantly enters the current static calendar date into the active cell?",
+    "options": [
+      "1. Ctrl + Shift + :",
+      "2. Ctrl + ;",
+      "3. Alt + D",
+      "4. Shift + F3"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Excel 2019 में कौन-सा विशिष्ट कीबोर्ड संयोजन सक्रिय सेल में वर्तमान स्‍टैटिक कैलेंडर तिथि तुरंत दर्ज करता है? Options :",
+    "options": [
+      "1. Ctrl + Shift + :",
+      "2. Ctrl + ;",
+      "3. Alt + D",
+      "4. Shift + F3"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "To search using Google for an exact sequence of words as a phrase, which punctuation marks should enclose the search phrase?",
+    "options": [
+      "1. Parentheses ( )",
+      "2. Asterisks * *",
+      "3. Quotation marks \" \"",
+      "4. Brackets [ ]"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "गूगल (Google) का उपयोग करके शब्दों के एक सटीक अनुक्रम (exact sequence of words) को एक वाक्यांश (phrase) के रूप में खोजने के लिए, खोज वाक्यांश (search phrase) को किस विराम चिह्न (punctuation mark) के भीतर बंद (enclose) किया जाना चाहिए?",
+    "options": [
+      "1. कोष्ठक (Parentheses) ( )",
+      "2. तारांकन (Asterisks) * *",
+      "3. उद्धरण चिह्न (Quotation marks) \" \"",
+      "4. वर्गाकार कोष्ठक (Brackets) [ ]"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "When you click the paperclip icon in an email client to select and attach a local document for sending, which underlying network process is being initiated?",
+    "options": [
+      "1. Downloading",
+      "2. Uploading",
+      "3. Routing",
+      "4. Encrypting"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "जब आप ईमेल क्लाइंट में किसी स्थानीय दस्तावेज को भेजने के लिए उसे सेलेक्‍ट और अटैच करने हेतु पेपरक्लिप आइकन पर क्लिक करते हैं तो कौन-सी अंतर्निहित नेटवर्क प्रक्रिया शुरू होती है?",
+    "options": [
+      "1. डाउनलोडिंग",
+      "2. अपलोडिंग",
+      "3. रूटिंग",
+      "4. एन्क्रिप्टिंग"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What does the 'S' in the HTTPS protocol of a website URL explicitly signify for the user? Options :",
+    "options": [
+      "1. Speed",
+      "2. System",
+      "3. Secure",
+      "4. Standard"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "वेबसाइट URL के HTTPS प्रोटोकॉल में 'S' उपयोगकर्ता के लिए स्पष्ट रूप से क्या दर्शाता है?",
+    "options": [
+      "1. स्पीड",
+      "2. सिस्टम",
+      "3. सिक्योर",
+      "4. स्टैंडर्ड"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which of the following is considered a core, inherent benefit of using a native cloud-hosted document platform (such as Google Docs) for team collaboration?",
+    "options": [
+      "1. The ability to format text with custom fonts",
+      "2. The requirement of a local software installation for all users",
+      "3. The ability for multiple users to co-author and edit the document simultaneously in real-time",
+      "4. The ability to export documents exclusively as PDFs"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "टीम सहयोग (team collaboration) के लिए मूल क्लाउड-होस्टेड दस्तावेज़ प्लेटफ़ॉर्म (जैसे Google Docs) का उपयोग करने का मुख्य, अंतर्निहित लाभ (inherent benefit) निम्नलिखित में से किसे माना जाता है?",
+    "options": [
+      "1. कस्टम फ़ॉन्ट के साथ टेक्स्ट को फ़ॉर्मेट करने की क्षमता",
+      "2. सभी उपयोगकर्ताओं के लिए स्थानीय सॉफ़्टवेयर इंस्टॉलेशन (local software installation) की आवश्यकता",
+      "3. कई उपयोगकर्ताओं के लिए एक साथ वास्तविक समय (real-time) में दस्तावेज़ को सह-लेखक (co-author) और संपादित करने की क्षमता",
+      "4. दस्तावेज़ों को विशेष रूप से PDF के रूप में निर्यात (export) करने की क्षमता"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In MS Word 2019, if you want a recurring company logo to automatically appear within the designated top area of every page of your report, which document layout section should you insert it into?",
+    "options": [
+      "1. Watermark",
+      "2. Header",
+      "3. Footer",
+      "4. Title Page"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "MS Word 2019 में, यदि आप चाहते हैं कि एक आवर्ती कंपनी लोगो (recurring company logo) आपकी रिपोर्ट के प्रत्येक पृष्ठ के निर्दिष्ट शीर्ष क्षेत्र (top area) में स्वचालित रूप से दिखाई दे, तो आपको इसे किस दस्तावेज़ लेआउट अनुभाग (document layout section) में सम्मिलित करना चाहिए?",
+    "options": [
+      "1. वाटरमार्क",
+      "2. हेडर",
+      "3. फुटर",
+      "4. टाइटल पेज"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "You have divided a Word 2019 document into two separate sections using a Next Page section break. You want to create a completely new footer for the second section without changing the footer in the first section. Which feature must you turn off in the second section's footer?",
+    "options": [
+      "1. Different First Page",
+      "2. Show Document Text",
+      "3. Link to Previous",
+      "4. Page Margins"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "आपने Next Page सेक्शन ब्रेक का उपयोग करके Word 2019 दस्तावेज को दो अलग सेक्शन में बाँटा है। पहले सेक्शन का फुटर बदले बिना दूसरे सेक्शन के लिए बिल्कुल नया फुटर बनाने हेतु दूसरे सेक्शन के फुटर में कौन-सी सुविधा बंद करनी होगी? Options :",
+    "options": [
+      "1. Different First Page",
+      "2. Show Document Text",
+      "3. Link to Previous",
+      "4. Page Margins"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "When viewing a presentation, if a speaker displays a Line Graph mapping a company's sales revenue against a series of consecutive months, what is the primary analytical purpose of this visual?",
+    "options": [
+      "1. To show the proportional breakdown of a whole",
+      "2. To highlight continuous trends over a time period",
+      "3. To compare discrete, unrelated categories",
+      "4. To map hierarchical structural data"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "प्रेजेंटेजेंटेशन देखते समय यदि वक्ता क्रमागत महीनों की श्रृंखला के संदर्भ में कंपनी के बिक्री राजस्व को दर्शाने वाला Line Graph दिखाता है, तो इस विजुअल का मुख्य विश्लेषणात्मक उद्देश्य क्या है?",
+    "options": [
+      "1. किसी संपूर्ण का आनुपातिक विभाजन दर्शाना",
+      "2. समय अवधि में निरंतर रुझानों को प्रमुखता से दर्शाना",
+      "3. अलग-अलग, असंबंधित श्रेणियों की तुलना करना",
+      "4. पदानुक्रमित संरचनात्मक डेटा मैप करना"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "An email was sent to you and five of your colleagues. You want to send a response that only the original sender will receive. Which action must you take?",
+    "options": [
+      "1. Forward",
+      "2. Reply All",
+      "3. Reply",
+      "4. BCC"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "एक ईमेल आपको और आपके पाँच सहकर्मियों को भेजा गया था। आप ऐसा उत्तर भेजना चाहते हैं जो केवल मूल प्रेषक को मिले। आपको कौन-सी कार्रवाई करनी चाहिए?",
+    "options": [
+      "1. Forward",
+      "2. Reply All",
+      "3. Reply",
+      "4. BCC"
+    ],
+    "answer": 2
+  }
+],
+  
+
 "5th Sep 2026 - Shift1": [
   {
     "q": "Which statement best describes the role of a compiler in computer languages?",
